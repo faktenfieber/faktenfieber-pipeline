@@ -1,9 +1,6 @@
 [
  {
   "tag": "2026-10-29",
-  "yt_abos": 1,
-  "yt_aufrufe_gesamt": 1192,
-  "yt_shorts_90": 0,
   "ig_follower": 2,
   "ig_beitraege": 8
  },
@@ -301,6 +298,16 @@
   "ig_follower": null,
   "ig_beitraege": null,
   "yt_videos_summe": null,
+  "basis_zeit": "00:06"
+ },
+ {
+  "tag": "2026-11-29",
+  "yt_abos": 62,
+  "yt_aufrufe_gesamt": 71578,
+  "yt_shorts_90": 71717,
+  "ig_follower": null,
+  "ig_beitraege": null,
+  "yt_videos_summe": 71727,
   "basis_zeit": "00:06"
  }
 ]
