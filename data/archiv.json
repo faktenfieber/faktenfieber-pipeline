@@ -2996,7 +2996,12 @@
   "ig_link": null,
   "run_id": "45576917510",
   "dauer": 60.7,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637668+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -3021,7 +3026,12 @@
   "ig_link": null,
   "run_id": "45634848738",
   "dauer": 72.4,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637685+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -3046,7 +3056,12 @@
   "ig_link": null,
   "run_id": "45755666414",
   "dauer": 57.8,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637688+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -3071,7 +3086,12 @@
   "ig_link": null,
   "run_id": "45783779627",
   "dauer": 75.1,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637691+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -3096,7 +3116,12 @@
   "ig_link": null,
   "run_id": "45839743607",
   "dauer": 57.8,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637693+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -3121,7 +3146,12 @@
   "ig_link": null,
   "run_id": "45940364882",
   "dauer": 45.0,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637695+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -3146,7 +3176,12 @@
   "ig_link": null,
   "run_id": "45966234841",
   "dauer": 60.9,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637697+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3171,7 +3206,12 @@
   "ig_link": null,
   "run_id": "46016581799",
   "dauer": 46.5,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637700+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3196,7 +3236,12 @@
   "ig_link": null,
   "run_id": "46107879502",
   "dauer": 64.0,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 3,
+   "yt_likes": 0
+  },
+  "punkte": 0.1,
+  "stats_am": "2026-11-28T23:30:36.637705+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3221,7 +3266,12 @@
   "ig_link": null,
   "run_id": "46126153749",
   "dauer": 49.8,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637707+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3246,6 +3296,11 @@
   "ig_link": null,
   "run_id": "46150926905",
   "dauer": 61.8,
-  "stats": {}
+  "stats": {
+   "yt_aufrufe": 0,
+   "yt_likes": 0
+  },
+  "punkte": 0.0,
+  "stats_am": "2026-11-28T23:30:36.637710+01:00"
  }
 ]
