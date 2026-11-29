@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-11-29T11:56:46.985179+01:00"
+  },
+  "2026-11-29 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "46273218313",
+   "message_id": 702,
+   "titel": "Dieser Kunststoff ist unzerstörbar",
+   "thema": "Polytetrafluorethylen",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-11-29T15:34:06.678440+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAICvWsMN95KolPawW7K9C8pAYa7JqzaAAIiJgACTuhhUPnony4QwgpZPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
