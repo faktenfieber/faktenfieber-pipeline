@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-11-29T07:56:46.256468+01:00"
+  },
+  "2026-11-29 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "46242949512",
+   "message_id": 696,
+   "titel": "Wie ein Kurde die Boxwelt 2026 eroberte",
+   "thema": "Agit Kabayel",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-11-29T09:36:00.482121+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAICt2sL4--WrwmxZ9RBmz_D8DiKwWNTAALiHgACTuhZUEHyWEKT-BF5PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
