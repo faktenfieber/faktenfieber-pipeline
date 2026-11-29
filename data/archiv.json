@@ -3344,5 +3344,30 @@
   "run_id": "46242949512",
   "dauer": 62.1,
   "stats": {}
+ },
+ {
+  "slot": "2026-11-29 18:00",
+  "gepostet": "2026-11-29T17:56:52.797092+01:00",
+  "titel": "Dieser Kunststoff ist unzerstörbar",
+  "thema": "Polytetrafluorethylen",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "serie",
+  "folge": 114,
+  "fan": null,
+  "frage": "Was würdest du mit Teflon beschichten?",
+  "catch": 9,
+  "faden": 7,
+  "serie": "Sonntags-Erfinder",
+  "schwierigkeit": 5.7,
+  "modus": "fakt",
+  "text": "Selbst Königswasser kann dieses Material nicht zerstören. Das ist Teflon, ein Kunststoff aus Fluor und Kohlenstoff. Es wurde 1938 entdeckt, während die Suche nach Kältemitteln. Chemiker Roy Plunkett fand weißes Pulver in seinem Gaszylinder. Das Gas polymerisierte zu PTFE, einem völlig neuen Stoff. Zuerst war es unbrauchbar, weil die Herstellung zu teuer war. Dann brauchte das Manhattan-Projekt Schutz vor korrosivem Uran. Nur PTFE-Beschichtungen schützten die Gefäße vor dem Giftgas. Später beschichtete eine Ehefrau ihre Töpfe damit. 1954 bekamen sie dafür ein Patent für Pfannen. Heute rutscht PTFE so gut, wie nasses Eis auf nassem Eis. Nichts haftet an der Oberfläche, der Kontaktwinkel liegt bei 126 Grad. Aber Vorsicht: Über 400 Grad wird es hochtoxisch. Und genau deshalb ist es so unangreifbar:",
+  "stunde": "18",
+  "ig": null,
+  "yt": "nqkwKdlI8CA",
+  "ig_link": null,
+  "run_id": "46273218313",
+  "dauer": 65.7,
+  "stats": {}
  }
 ]
