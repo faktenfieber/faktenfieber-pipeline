@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-11-30T07:56:42.970603+01:00"
+  },
+  "2026-11-30 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "46382331613",
+   "message_id": 714,
+   "titel": "Wie ein Junge aus Tupelo die Welt eroberte",
+   "thema": "Elvis Presley",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-11-30T09:35:52.831464+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAICyWsNNWjxYY9cMeDfAAFHqN_Q6_CjmwACOB8AAltHaFDai4dUSCBHDD0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
