@@ -1,11 +1,5 @@
 [
  {
-  "tag": "2026-11-13",
-  "art": "hit",
-  "titel": "Ein Müllwagen Plastik versinkt im Ozean",
-  "lektion": "Schock‑Fakten am Abend posten für maximale Reichweite"
- },
- {
   "tag": "2026-11-14",
   "art": "hit",
   "titel": "Wie ein Debüt‑Hit 2003 die Charts eroberte",
@@ -178,5 +172,11 @@
   "art": "flop",
   "titel": "Der Chip, der dein Gehirn liest",
   "lektion": "Wähle eingängige, überraschende Themen und packende Hooks, nicht zu abstrakte Technik."
+ },
+ {
+  "tag": "2026-11-30",
+  "art": "flop",
+  "titel": "Wie ein Kurde die Boxwelt 2026 eroberte",
+  "lektion": "Klaren, breiten Titel wählen, Zielgruppe passen, Uhrzeit differenzieren."
  }
 ]
