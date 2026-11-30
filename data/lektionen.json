@@ -2,12 +2,6 @@
  {
   "tag": "2026-11-13",
   "art": "hit",
-  "titel": "Das 600‑jährige Rätselbuch, das keiner löst",
-  "lektion": "Nutze packende Hooks, spannende Themen und frühe Uhrzeiten für maximale Reichweite."
- },
- {
-  "tag": "2026-11-13",
-  "art": "hit",
   "titel": "Ein Müllwagen Plastik versinkt im Ozean",
   "lektion": "Schock‑Fakten am Abend posten für maximale Reichweite"
  },
@@ -178,5 +172,11 @@
   "art": "flop",
   "titel": "Warum wurde der Kellner im Garten gefesselt?",
   "lektion": "Klare, bekannte Themen, prägnanter Titel, starker Hook, Upload zur Hauptzuschauerzeit"
+ },
+ {
+  "tag": "2026-11-30",
+  "art": "flop",
+  "titel": "Der Chip, der dein Gehirn liest",
+  "lektion": "Wähle eingängige, überraschende Themen und packende Hooks, nicht zu abstrakte Technik."
  }
 ]
