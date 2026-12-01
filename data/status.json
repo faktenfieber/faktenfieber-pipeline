@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-11-30T17:57:06.496701+01:00"
+  },
+  "2026-12-01 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "46576258665",
+   "message_id": 722,
+   "titel": "WoW: 10 Mrd. Dollar Umsatz",
+   "thema": "World of Warcraft",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-01T05:35:34.189644+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC0WsOTpX4l9_EsBF1eXzKw4UaFI2QAAJ1HwACW0dwUJXl-CPRjLXYPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
