@@ -3491,5 +3491,30 @@
   "run_id": "46607606648",
   "dauer": 55.8,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-01 18:00",
+  "gepostet": "2026-12-01T17:57:19.025893+01:00",
+  "titel": "40 g leicht und nie am Boden – das Geheimnis",
+  "thema": "Mauersegler",
+  "hook_stil": "Zeitsprung",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 120,
+  "fan": null,
+  "frage": "Welcher Fakt über den Mauersegler überrascht dich am meisten?",
+  "catch": 9,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 4.3,
+  "modus": "fakt",
+  "text": "Ein 40‑Gramm‑Vogel umrundet Europa im Flug – glaubst du? Das ist der Mauersegler, der im Sommer über Europa schwirrt. Er lebt fast sein ganzes Leben in der Luft. Seine kurzen Beine dienen nur zum Festhalten an Mauern. Im Sturzflug erreicht er über 200 km/h. Manche Quellen geben ein Gewicht von 3,5 Gramm an, andere berichten 40 Gramm. Die Flügelspannweite liegt zwischen 40 und 44 cm. Im Sommer bilden sie laute „Screaming‑Parties“ mit 10–20 Vögeln. Dabei koordinieren sie den Aufstieg zum Nistplatz und tauschen Infos aus. Im Winter ziehen sie nach Afrika, meist südlich des Äquators. Dort findet die Jugendmauser statt, bevor sie im Frühjahr zurückkehren. Und genau das erklärt, warum er zehn Monate nonstop bleibt.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "NQsx8pUmOxA",
+  "ig_link": null,
+  "run_id": "46668224660",
+  "dauer": 53.8,
+  "stats": {}
  }
 ]
