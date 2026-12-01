@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-01T07:57:04.285225+01:00"
+  },
+  "2026-12-01 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "46607606648",
+   "message_id": 725,
+   "titel": "Wie ein 3 Meter Drache Menschen jagt",
+   "thema": "Komodowaran",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-01T09:34:54.555561+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC1GsOhq16RcRZwzPN9PYONUGFbsRyAALwIAACW0d4UDv6RKlQpK1hPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
