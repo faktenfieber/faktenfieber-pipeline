@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-01T11:56:53.118137+01:00"
+  },
+  "2026-12-01 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "46668224660",
+   "message_id": 728,
+   "titel": "40 g leicht und nie am Boden – das Geheimnis",
+   "thema": "Mauersegler",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-01T15:37:54.409387+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC12sO28GY4VF4iYPCd7BP70pc8DwTAAK8HgAC_L94UA1XqhmnOkX4PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
