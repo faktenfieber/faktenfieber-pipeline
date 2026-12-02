@@ -1,11 +1,4 @@
 {
- "521b7b8f812c4cb78e61cfba0172a7.mp3": {
-  "nachweis": "„The Sea&rsquo;s Gentle Breath“ von Adam Lullaby – CC BY 3.0 – https://www.jamendo.com/track/2327031",
-  "stimmung": "sanft",
-  "tags": "instrumental, kalimba, neutral, relaxing, speed_low",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "3e04924574794f2a8b6107fb56db0d.mp3": {
   "nachweis": "„II. Intermèdes (Lumière, les vacances)“ von Toucan – CC BY-SA 3.0 – https://www.jamendo.com/track/1988346",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„Andante im klassischen Stil“ von Arnold Wohler – CC BY-SA 3.0 – https://www.jamendo.com/track/1659166",
   "stimmung": "mystisch",
   "tags": "atmospheric, instrumental, piano, speed_medium",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "ce20bc483a7448219fbbd67e7d10fd.mp3": {
+  "nachweis": "„rainbow“ von Benjamin Lambert – CC BY-SA 3.0 – https://www.jamendo.com/track/1095391",
+  "stimmung": "sanft",
+  "tags": "instrumental, peaceful, piano, romantic, speed_medium, strings",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }
