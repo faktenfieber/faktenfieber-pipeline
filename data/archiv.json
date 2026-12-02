@@ -3558,5 +3558,30 @@
   "run_id": "46841948499",
   "dauer": 53.5,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-02 18:00",
+  "gepostet": "2026-12-02T17:57:03.644478+01:00",
+  "titel": "Der längste Alfa Romeo – fast fünf Meter lang",
+  "thema": "Alfa Romeo 2300",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 123,
+  "fan": null,
+  "frage": "Welches ungewöhnliche Auto aus deiner Heimat würdest du gern vorstellen?",
+  "catch": 9,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 4.3,
+  "modus": "fakt",
+  "text": "Der Alfa Romeo 2300 ist fast fünf Meter lang! Er ist eine viertürige Limousine, gebaut von FNM in Brasilien ab 1974. Das Design kommt aus Alfa Romeos Mailand‑Studio, von Cressoni und Scarnati. Er ist 41 cm länger als die Alfetta. Er ist 7 cm breiter als die Alfetta. Unter der Haube steckt ein 2 310 cc Vierzylinder. Er leistet 140 SAE‑PS (115 DIN‑PS). Der Motorblock ist aus Grauguss. Nur der Zylinderkopf ist aus Aluminium – selten bei Alfa Romeo. Das Getriebe sitzt direkt am Motor. Bei der Alfetta sitzt es quer hinter den Rädern. 1977 wurden die Türgriffe durch rechteckige Drucktasten ersetzt – ein kleiner Look‑Change. Trotz guter Ausstattung verkaufte sich das Modell kaum und war in Europa ein Flop als 2300 Rio. Deshalb ist er fast fünf Meter lang.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "j-5ouQ_RgnQ",
+  "ig_link": null,
+  "run_id": "46903433638",
+  "dauer": 64.6,
+  "stats": {}
  }
 ]
