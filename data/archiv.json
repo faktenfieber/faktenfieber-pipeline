@@ -3625,5 +3625,30 @@
   "run_id": "47067164403",
   "dauer": 62.5,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-03 18:00",
+  "gepostet": "2026-12-03T17:57:17.559121+01:00",
+  "titel": "Wie ein Leak‑Server 2006 die Macht veränderte",
+  "thema": "WikiLeaks",
+  "hook_stil": "Zeitsprung",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 126,
+  "fan": null,
+  "frage": "Welches geheime Leak würdest du gerne sehen?",
+  "catch": 9,
+  "faden": 7,
+  "serie": null,
+  "schwierigkeit": 6.1,
+  "modus": "fakt",
+  "text": "Im Jahr 2006 startete eine Enthüllungsplattform – WikiLeaks. Gegründet am 4. Oktober 2006 von Julian Assange. Die Plattform teilt geheime Infos aus. Bis heute wurden über zehn Millionen Dokumente geteilt. Ein Highlight ist das Video vom Bagdad‑Angriff 2007. Dort erschoss ein US‑Hubschrauber Zivilisten. 2016 teilte WikiLeaks E‑Mails des DNC. Die Enthüllungen lösten den Rücktritt der Chefin aus. Auch Betrug in Kenia und Island kam ans Licht. Viele Medien loben die Arbeit für Transparenz. Finanzierer wurden jedoch von Visa und Mastercard blockiert. Trotz allem bleibt WikiLeaks ein Symbol für freien Zugang.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "zFAfBzpYaug",
+  "ig_link": null,
+  "run_id": "47127498800",
+  "dauer": 52.2,
+  "stats": {}
  }
 ]
