@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-02T17:57:03.643490+01:00"
+  },
+  "2026-12-03 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47034862331",
+   "message_id": 742,
+   "titel": "Fast eine Million für eine Aktie",
+   "thema": "Berkshire Hathaway",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-03T05:32:18.571823+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC5WsQ8NKrkKHF3XHY3grnbwGS8m7vAALQHgACYcuJUGvEvEDawUw4PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
