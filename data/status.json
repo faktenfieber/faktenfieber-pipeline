@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-03T11:57:02.961081+01:00"
+  },
+  "2026-12-03 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47127498800",
+   "message_id": 749,
+   "titel": "Wie ein Leak‑Server 2006 die Macht veränderte",
+   "thema": "WikiLeaks",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-03T15:40:34.973782+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC7GsRf2JgEhR1N6pOsDefOD9sqkcPAALdHwACYcuJUIFoNmBwT1ziPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
