@@ -3667,5 +3667,30 @@
   "run_id": "47267095808",
   "dauer": 75.1,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-04 18:00",
+  "gepostet": "2026-12-04T17:56:50.027077+01:00",
+  "titel": "Unsinkbares Schiff sank nach vier Tagen",
+  "thema": "Titanic (1997)",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "serie",
+  "folge": 128,
+  "fan": null,
+  "frage": "Welches Detail aus Titanic überrascht dich am meisten?",
+  "catch": 9,
+  "faden": 5,
+  "serie": "Fail-Freitag",
+  "schwierigkeit": 6.4,
+  "modus": "fakt",
+  "text": "Dieses Schiff galt als unsinkbar – sank am 15. April 1912. James Cameron machte 1997 einen Film. Das Team baute ein riesiges Schiff-Modell. Das kostete 200 Millionen Dollar. DiCaprio und Winslet spielten die Liebenden. Premiere war im November 1997 in Tokyo. Über 130 Millionen sahen ihn in den USA. Weltweit spielte er 1,84 Milliarden ein. Der Film gewann elf Oscars. Er ist 194 Minuten lang. Und genau das führte zum legendären Untergang.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "FLTUwYvJboI",
+  "ig_link": null,
+  "run_id": "47354711488",
+  "dauer": 44.9,
+  "stats": {}
  }
 ]
