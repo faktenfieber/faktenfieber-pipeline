@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-04T07:56:58.216401+01:00"
+  },
+  "2026-12-04 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47354711488",
+   "message_id": 758,
+   "titel": "Unsinkbares Schiff sank nach vier Tagen",
+   "thema": "Titanic (1997)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-04T15:34:35.440533+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC9WsSz3qy4k5tR7w8D1hXnHLbEpXRAAKsIQACYcuRULELPuUnJsDRPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
