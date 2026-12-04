@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-04T17:56:50.026409+01:00"
+  },
+  "2026-12-05 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47387314771",
+   "message_id": 761,
+   "titel": "Wie ein Mini‑Kampf den Suez blockierte",
+   "thema": "Suezkrise",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-04T18:32:27.807648+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC-GsS-SuhPUcKBRXpExNcVkXKMPmoAAIgIQAC61KZUOUpRw_hPYO9PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
