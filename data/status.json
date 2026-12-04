@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-03T17:57:17.558368+01:00"
+  },
+  "2026-12-04 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47267095808",
+   "message_id": 752,
+   "titel": "Wie ein Tropfen Blut 18 Mrd. $ kostete",
+   "thema": "Elizabeth Holmes",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-04T05:37:20.241199+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC72sSQ38_jgNMZuWfXdATn3FGmz-TAAIqIAACYcuRUGQRtZBNOiUMPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
