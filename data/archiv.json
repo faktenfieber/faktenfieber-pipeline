@@ -3736,5 +3736,30 @@
   "run_id": "47499473723",
   "dauer": 59.9,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-05 18:00",
+  "gepostet": "2026-12-05T17:57:04.568784+01:00",
+  "titel": "Wer das falsch sagte, wurde gefressen",
+  "thema": "Das Rätsel der Sphinx",
+  "hook_stil": "Zeitsprung",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 131,
+  "fan": null,
+  "frage": "Welches antike Rätsel würdest du heute noch lösen wollen?",
+  "catch": 9,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 3.7,
+  "modus": "fakt",
+  "text": "Die Sphinx fraß jeden, der ihr Rätsel nicht knackte. Stell dir vor, du bist in Theben. Ein Monster belagert die Stadt. Die Sphinx stellte ein Rätsel. Niemand löste es. Bis Oedipus kam. Das Rätsel lautete: Was geht am Morgen auf vier Beinen? Und mittags auf zwei? Und abends auf drei? Oedipus antwortete: Der Mensch. Kind, Erwachsener, Greis mit Stock. Damit stürzte die Sphinx sich in den Tod. Theben war frei. Oedipus gewann die Königin. Er wusste nicht, dass sie seine Mutter war. Ein einziges Rätsel änderte das Schicksal der ganzen Stadt. Erzähl das jemandem: Die Sphinx fraß, Oedipus löste, Theben war gerettet. Und so begann die Geschichte, die Theben rettete: Und so begann die Geschichte, die Theben rettete:",
+  "stunde": "18",
+  "ig": null,
+  "yt": "xQF578xpM5M",
+  "ig_link": null,
+  "run_id": "47527298210",
+  "dauer": 60.4,
+  "stats": {}
  }
 ]
