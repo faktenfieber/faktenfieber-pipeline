@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-05T17:57:04.567968+01:00"
+  },
+  "2026-12-06 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47574521281",
+   "message_id": 772,
+   "titel": "Leopard eroberte 1963 Cannes",
+   "thema": "Der Leopard (1963)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-05T23:05:53.646939+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDA2sUisEiWybENwo4VSINwCCL8q_BAAKxHgAC61KpUILI-05VojSZPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
