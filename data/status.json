@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-05T07:57:05.032635+01:00"
+  },
+  "2026-12-05 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47499473723",
+   "message_id": 766,
+   "titel": "Das 1993‑Patent, das 2017 die Welt drehte",
+   "thema": "Fidget Spinner",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-05T09:39:32.900040+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIC_WsTzcRPU0cajOPUKY1IhShuwYYgAAKSIgAC61KhUEDZah0AAQJ2Yz0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
