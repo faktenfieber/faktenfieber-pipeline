@@ -1,11 +1,4 @@
 {
- "94fd1ed1b1a84f0db1705fed84038d.mp3": {
-  "nachweis": "„Prélude“ von Ehma – CC BY 3.0 – https://www.jamendo.com/track/1687390",
-  "stimmung": "sanft",
-  "tags": "emotional, instrumental, neutral, piano, soft, speed_medium",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "14ebdf5431ac4be89cf02946708381.mp3": {
   "nachweis": "„DreamDance 31 [ambient]“ von Hardcore Scm – CC BY 3.0 – https://www.jamendo.com/track/1196388",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„Desorden“ von Orquesta Arrecife – CC BY 3.0 – https://www.jamendo.com/track/1370142",
   "stimmung": "mystisch",
   "tags": "atmospheric, film, instrumental, piano, pianomelody, sad",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "8e2ea12ab6ac43adacd09c53e37a08.mp3": {
+  "nachweis": "„Silent dreams“ von zero-project – CC BY 3.0 – https://www.jamendo.com/track/1640796",
+  "stimmung": "mystisch",
+  "tags": "acousticguitar, atmospheric, cinematic, dreamy, instrumental, neutral",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }

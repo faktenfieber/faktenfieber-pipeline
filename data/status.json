@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-05T11:56:46.083655+01:00"
+  },
+  "2026-12-05 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47527298210",
+   "message_id": 769,
+   "titel": "Wer das falsch sagte, wurde gefressen",
+   "thema": "Das Rätsel der Sphinx",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-05T14:56:10.140733+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDAAFrFBf5hnb9Z64ap6rgjRcj19dE0gAC8R0AAutSqVA1R48cCaD2hz0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
