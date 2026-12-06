@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-06T13:07:03.432919+01:00"
+  },
+  "2026-12-06 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47658155620",
+   "message_id": 783,
+   "titel": "Wie ein Kinderstar 2022 die Charts eroberte",
+   "thema": "Nina Chuba",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-06T15:02:27.521984+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDDmsVavP3auaIZIJx0lLgpfXtLHqqAAJXHwACZdCxUBgZCTx_s0T4PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
