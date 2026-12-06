@@ -1,11 +1,4 @@
 {
- "e0413e7573834e2b99cabad381367c.mp3": {
-  "nachweis": "„DreamDance 37 [Ambient]“ von Hardcore Scm – CC BY 3.0 – https://www.jamendo.com/track/1348206",
-  "stimmung": "sanft",
-  "tags": "instrumental, neutral, peaceful, speed_low",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "db74492d32ed4aecb54f0376f0cd56.mp3": {
   "nachweis": "„A Gentle Rain“ von Aosi – CC BY 3.0 – https://www.jamendo.com/track/471473",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„Silence“ von LW§LH – CC BY-SA 3.0 – https://www.jamendo.com/track/1243383",
   "stimmung": "sanft",
   "tags": "instrumental, piano, sad, sentimental, soft, speed_medium",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "b5288072b38e4752aeaedd4ec004b0.mp3": {
+  "nachweis": "„Ike, The Gentle Yeti Poodle, Op 215“ von Edward Schaffer – CC BY-SA 3.0 – https://www.jamendo.com/track/1092021",
+  "stimmung": "sanft",
+  "tags": "instrumental",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }

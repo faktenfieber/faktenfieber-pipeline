@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-06T17:56:50.822879+01:00"
+  },
+  "2026-12-07 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47707953606",
+   "message_id": 790,
+   "titel": "Wie ein TikTok‑Hit 2026 die Charts stürmte",
+   "thema": "Jamie Miller",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-06T23:13:59.811455+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDFWsV3ifHVgz-HmX64DgJ7u2em7NhAAJdIAACZdCxUOMO77hPu_oXPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
