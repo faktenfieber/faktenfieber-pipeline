@@ -3878,5 +3878,30 @@
   "run_id": "47707953606",
   "dauer": 61.7,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-07 12:00",
+  "gepostet": "2026-12-07T11:56:54.089838+01:00",
+  "titel": "Sechs Länder, ein Film – das Rätsel",
+  "thema": "Inception",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 137,
+  "fan": null,
+  "frage": "Welchen Film solltest du als Nächstes nehmen?",
+  "catch": 8,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 5.1,
+  "modus": "fakt",
+  "text": "Sechs Länder, ein Film – wie kam das? Es ist Inception, ein Science-Fiction-Thriller von 2010. Regisseur Christopher Nolan schrieb auch das Drehbuch selbst. Das Budget lag bei 160 Millionen US-Dollar. Leonardo DiCaprio spielt den Dieb Dom Cobb. Er stiehlt Informationen direkt aus dem Träumen seiner Opfer. Sein Auftrag: Einen Gedanken in den Kopf eines anderen pflanzen. Das nennt man Inception und galt bisher als unmöglich. Sein Team betäubt das Ziel heimlich auf einem Flug. Doch der Plan scheitert fast durch einen Fehler. Zeit vergeht im Traum viel schneller als in der Realität. Die Kritik lobte die ungewöhnlich komplexe Handlung. Weltweit spielte er über 825 Millionen Dollar ein. Und das Geheimnis begann in sechs Ländern, genau dort, wo alles begann.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "SyVRyOrO1J0",
+  "ig_link": null,
+  "run_id": "47781026397",
+  "dauer": 62.8,
+  "stats": {}
  }
 ]
