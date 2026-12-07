@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-07T11:56:54.088835+01:00"
+  },
+  "2026-12-07 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47842764353",
+   "message_id": 798,
+   "titel": "Flügelloser Riese jagte Auto 1966",
+   "thema": "Mothman",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-07T15:35:15.386960+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDHWsWxCI6tnYN2HI6YWuq0-GV-48UAAIfHQACZdC5ULkdjTbwtIudPQQ",
+   "modus": "raetsel"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
