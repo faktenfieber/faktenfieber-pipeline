@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-07T07:57:01.670757+01:00"
+  },
+  "2026-12-07 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47781026397",
+   "message_id": 795,
+   "titel": "Sechs Länder, ein Film – das Rätsel",
+   "thema": "Inception",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-07T09:33:47.474953+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDGmsWb2tdO2UqZf4BSiBxg4mmN54rAAK0HAACZdC5UFYq0F7peviCPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-11-17T17:26:13.842526+01:00",
