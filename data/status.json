@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-08T11:57:00.976350+01:00"
+  },
+  "2026-12-08 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48082262868",
+   "message_id": 810,
+   "titel": "Der Tag, an dem Sikkim sein Königtum verlor",
+   "thema": "Königreich Sikkim",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-08T15:43:20.817483+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDKWsYF4VhNYnZMIsXFpau9GU55P4kAAJmLQAClIPBUJlwm4qjvJiPPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
