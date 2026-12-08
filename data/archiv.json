@@ -1306,11 +1306,9 @@
   "stats": {
    "likes": 0,
    "kommentare": 0,
-   "aufrufe": null,
-   "yt_aufrufe": 300,
-   "yt_likes": 5
+   "aufrufe": null
   },
-  "punkte": 20.0,
+  "punkte": 0.0,
   "stats_am": "2026-12-08T17:41:07.576693+01:00"
  },
  {
