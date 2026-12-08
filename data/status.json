@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-07T17:57:06.487985+01:00"
+  },
+  "2026-12-08 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "47987115746",
+   "message_id": 802,
+   "titel": "Der 1839‑Beat, der dein Ohr betrügt",
+   "thema": "Binaurale Beats",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-08T05:35:01.602793+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDIWsXiPQ5zriuSBHI9a22xcmmbVvsAAJRKAAClIO5UD5ulJAh3MCIPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
