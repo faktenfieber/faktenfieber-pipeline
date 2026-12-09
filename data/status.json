@@ -421,6 +421,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-09T17:58:05.328533+01:00"
+  },
+  "2026-12-10 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48374814376",
+   "message_id": 826,
+   "titel": "Wie ein Kind 1951 die Musikwelt veränderte",
+   "thema": "Cornelia Froboess",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-09T19:35:00.771139+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDOWsZn1RK4oCHHUZ9VE-aZbUCwMWQAAJxHwACLs3IUF2eydrCnRHIPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
