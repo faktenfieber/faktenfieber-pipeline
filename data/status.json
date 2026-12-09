@@ -421,6 +421,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-09T07:56:59.734411+01:00"
+  },
+  "2026-12-09 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48339466759",
+   "message_id": 823,
+   "titel": "Der höchste Berg im Norden – ein Geheimnis",
+   "thema": "Sachsen-Anhalt",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-09T16:46:30.326473+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDNmsZd9WL4J0duS1aMc9hRFATrx4wAALyHgACLs3IUOdwgofdESRPPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",

@@ -1,11 +1,4 @@
 {
- "52bfd0832c4740b6a7d80af91f50b7.mp3": {
-  "nachweis": "„Sunrise over the misty mountains“ von zero-project – CC BY 3.0 – https://www.jamendo.com/track/682358",
-  "stimmung": "sanft",
-  "tags": "instrumental, neutral, orchestra, peaceful, piano, speed_medium",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "48aa570a26f94f9fa34c8f71350dfb.mp3": {
   "nachweis": "„DreamDance 34 [ambient]“ von Hardcore Scm – CC BY 3.0 – https://www.jamendo.com/track/1196240",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„Sinfonia Autunnale“ von Naturalbodyartist – CC BY-SA 3.0 – https://www.jamendo.com/track/1107700",
   "stimmung": "mystisch",
   "tags": "instrumental, melancholic, piano, soft, speed_low, strings",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "2365ef82c7434b3997793da5dbc6cf.mp3": {
+  "nachweis": "„Gentle Play“ von dR-Brand – CC BY-SA 3.0 – https://www.jamendo.com/track/1161821",
+  "stimmung": "sanft",
+  "tags": "digital, instrumental, speed_medium",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }
