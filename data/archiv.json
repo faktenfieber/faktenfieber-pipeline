@@ -1399,11 +1399,9 @@
   "stats": {
    "likes": 0,
    "kommentare": 0,
-   "aufrufe": null,
-   "yt_aufrufe": 188,
-   "yt_likes": 1
+   "aufrufe": null
   },
-  "punkte": 10.4,
+  "punkte": 0.0,
   "stats_am": "2026-12-09T17:41:14.055659+01:00"
  },
  {
@@ -4015,6 +4013,31 @@
   "ig_link": null,
   "run_id": "48229025610",
   "dauer": 51.1,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-09 18:00",
+  "gepostet": "2026-12-09T17:58:05.329381+01:00",
+  "titel": "Der höchste Berg im Norden – ein Geheimnis",
+  "thema": "Sachsen-Anhalt",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 143,
+  "fan": null,
+  "frage": "Welches UNESCO‑Denkmäler aus Sachsen‑Anhalt würdest du besuchen?",
+  "catch": 8,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 5.0,
+  "modus": "fakt",
+  "text": "Der Brocken ist 1.141 Meter hoch. Er ist der höchste Berg im Norden. Kaum zu glauben, oder? Er ragt hoch über das Land Sachsen-Anhalt. Das Land entstand 1947. Es vereinte Anhalt und Teile Sachsens. Hauptstadt Magdeburg liegt in der fruchtbaren Magdeburger Börde. Dort und in Halle gibt es mehrere Hochschulen. Das Land hat fünf UNESCO-Welterbestätten. Dazu zählen die Luther-Denkmäler in Eisleben und Wittenberg. Im Süden liegt der Harz mit dem Brocken. Rund 2,14 Millionen Menschen leben hier. Es grenzt an vier andere Bundesländer. Autobahnen A2 und A9 verbinden Ost und West. Und genau das macht Sachsen‑Anhalt zu Deutschlands überraschend höchsten Land.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "f4jm0RihxSA",
+  "ig_link": null,
+  "run_id": "48339466759",
+  "dauer": 55.3,
   "stats": {}
  }
 ]
