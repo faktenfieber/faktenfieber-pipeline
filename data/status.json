@@ -421,6 +421,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-10T17:57:19.608546+01:00"
+  },
+  "2026-12-11 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48638869688",
+   "message_id": 836,
+   "titel": "Krypto war wertvoller als Deutschland",
+   "thema": "Kryptowährung",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-10T21:33:29.790977+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDQ2sbDJlTwBRNH1rMAAFnVmLB76i8LQACBx8AApxi2VA_sU0gGrO1XD0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
