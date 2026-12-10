@@ -421,6 +421,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-10T07:57:02.871267+01:00"
+  },
+  "2026-12-10 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48505292357",
+   "message_id": 829,
+   "titel": "Das 2012‑Puzzle, das nur Genies knacken",
+   "thema": "Cicada 3301",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-10T09:36:41.364874+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDPGsaZJivgUREhs3ct5Y2lNRQ5zI0AAJbIgACLs3QUC1xpO8OkQZuPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
