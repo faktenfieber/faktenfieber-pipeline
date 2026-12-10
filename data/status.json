@@ -421,6 +421,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-10T11:56:58.822159+01:00"
+  },
+  "2026-12-10 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48568664666",
+   "message_id": 833,
+   "titel": "Die schwarze Bauernarmee, die alles verlor",
+   "thema": "Schwarzer Haufen",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-10T15:39:55.584763+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDQGsaubm5WyavLYBkBfU2hSkP9Lf0AAIiIgACLs3YUPaoQTcitw7rPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
