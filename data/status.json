@@ -421,6 +421,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-11T07:57:08.738710+01:00"
+  },
+  "2026-12-11 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48745476882",
+   "message_id": 839,
+   "titel": "Wie eine Frau die Politik von MV umkrempelt",
+   "thema": "Manuela Schwesig",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-11T09:36:57.199505+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDRmsbtiiUKsq0zP2CZc6ypU7I0ZQhAAKeIgACnGLhUAZbr0bxjY8kPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
