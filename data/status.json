@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-11T17:56:53.466202+01:00"
+  },
+  "2026-12-12 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48879858818",
+   "message_id": 845,
+   "titel": "AfD-Chef wird Ministerpräsident",
+   "thema": "Ulrich Siegmund",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-11T22:37:54.695692+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDTGscbTLXJbn09HvRsfBx9T9pc5ntAAKeIwACnGLpUFKv_vlufKTsPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
