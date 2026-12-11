@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-11T11:56:54.446459+01:00"
+  },
+  "2026-12-11 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48803102899",
+   "message_id": 842,
+   "titel": "Ex‑General wird 2026 Premier",
+   "thema": "Gadi Eizenkot",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-11T15:36:38.199048+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDSWscCnX9Qt1QUulqh0PgdbOIuhyxAAIqIwACnGLhUG2HEL743uzMPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
