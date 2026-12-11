@@ -4131,5 +4131,30 @@
   "run_id": "48638869688",
   "dauer": 61.4,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-11 12:00",
+  "gepostet": "2026-12-11T11:56:54.447373+01:00",
+  "titel": "Wie eine Frau die Politik von MV umkrempelt",
+  "thema": "Manuela Schwesig",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 148,
+  "fan": null,
+  "frage": "Welches Detail über Schwesig überrascht dich am meisten?",
+  "catch": 9,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 6.6,
+  "modus": "fakt",
+  "text": "Manuela Schwesig, 43, war 2017 MV’s erste Ministerpräsidentin. 1974 wurde sie in Frankfurt (Oder) geboren, wuchs in Seelow auf. Als Jugendliche hatte sie einen kleinen Auftritt im DEFA‑Film Verbotene Liebe. Nach dem Abitur 1992 arbeitete sie im Finanzamt von Brandenburg. 2003 trat sie mit 29 Jahren in die SPD ein. 2008 wurde sie Ministerin für Soziales und Gesundheit in MV. 2013 wurde sie Bundesministerin für Familie, Senioren, Frauen und Jugend. Am 4. Juli 2017 wurde sie Ministerpräsidentin – die erste Frau. 2023 bis 2024 leitete sie den Bundesrat. 2020 überwand sie nach einer Krebserkrankung die Therapie. Sie ist verheiratet und hat einen Sohn (2007) und eine Tochter (2016). März 2021 geriet sie wegen einer Corona‑Anzeige in die Kritik.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "2T4AYuC6sDU",
+  "ig_link": null,
+  "run_id": "48745476882",
+  "dauer": 68.1,
+  "stats": {}
  }
 ]
