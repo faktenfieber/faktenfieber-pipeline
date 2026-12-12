@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-12T11:56:51.591400+01:00"
+  },
+  "2026-12-12 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "48985839752",
+   "message_id": 853,
+   "titel": "Wie ein Film 165 Mio. $ kostet",
+   "thema": "Dune (2021)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-12T15:47:36.529384+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDVGsdXoe_WB_uE-Nm8F6m7cuDmv6LAAIiIAAChzroUD84g5uBVYqAPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
