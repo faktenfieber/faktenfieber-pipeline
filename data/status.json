@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-12T17:57:06.544754+01:00"
+  },
+  "2026-12-13 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49020909177",
+   "message_id": 856,
+   "titel": "8 Minuten Song tötete 3 Stars",
+   "thema": "American Pie (Lied)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-12T21:24:18.018996+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDV2sdrXH7hfhD-Oh92fZmkUvg8gqUAAJpIAAChzrwUAjzake6ER6fPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
