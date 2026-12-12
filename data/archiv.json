@@ -4202,5 +4202,30 @@
   "run_id": "48879858818",
   "dauer": 61.4,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-12 12:00",
+  "gepostet": "2026-12-12T11:56:51.592491+01:00",
+  "titel": "14 Berge, 753 Tote",
+  "thema": "Achttausender",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 151,
+  "fan": null,
+  "frage": "Was glaubst du, wer die nächste Rekordhalterin wird?",
+  "catch": 9,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 4.0,
+  "modus": "fakt",
+  "text": "Wusstest du, dass 753 Menschen hier starben? Es gibt 14 Berge. Sie sind über 8000 Meter hoch. Alle liegen in Asien. Zehn im Himalaya, vier im Karakorum. 1950 war der Annapurna der erste. 1964 der letzte. Messner kletterte 1986 alle 14. Ohne Sauerstoffflaschen. Kaltenbrunner schaffte es 2011. Sie war die erste Frau. Der Everest hat 4109 Besteigungen. Das ist der Rekord. Der Annapurna hat nur 154. Das ist der Tiefstwert. 2021 wurde der K2 im Winter bestiegen. Das war das Ende. Der älteste Kletterer war 86. Er stieg 2025 auf.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "BVgn_O75HuY",
+  "ig_link": null,
+  "run_id": "48952617978",
+  "dauer": 53.8,
+  "stats": {}
  }
 ]
