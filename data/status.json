@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-13T17:57:04.115500+01:00"
+  },
+  "2026-12-14 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49154022570",
+   "message_id": 874,
+   "titel": "Mädchen in eigener Wohnung ermordet",
+   "thema": "JonBenét Ramsey",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-13T20:37:09.783008+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDaWse8-W1l-zw2GLMqAmFJ7WldCQCAALoIgACaOD5UGiF_8_0h-Q9PQQ",
+   "modus": "raetsel"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
