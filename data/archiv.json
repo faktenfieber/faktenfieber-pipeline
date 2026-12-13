@@ -4294,5 +4294,30 @@
   "run_id": "49093999707",
   "dauer": 63.9,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-13 18:00",
+  "gepostet": "2026-12-13T17:57:04.116381+01:00",
+  "titel": "Wie dein Herd das Universum abbildet",
+  "thema": "Mikrowelle",
+  "hook_stil": "Stell dir vor",
+  "stimme": "Charon",
+  "quelle": "serie",
+  "folge": 155,
+  "fan": null,
+  "frage": "Welches überraschende Microwellen‑Phänomen würdest du gern testen?",
+  "catch": 9,
+  "faden": 4,
+  "serie": "Sonntags-Erfinder",
+  "schwierigkeit": 4.5,
+  "modus": "fakt",
+  "text": "Mikrowellen sind elektromagnetische Wellen mit Wellenlängen von einem Meter bis einem Millimeter. Stell dir vor, du erhitze dein Essen in Sekunden. Mikrowellen lassen Wasser im Essen vibrieren. Genau diese Technik nutzt dein Herd. Aber Mikrowellen sind nicht nur für die Küche da. Im Weltall füllen sie das ganze Universum. Forscher nutzen sie, um Stoffe zu testen. Und sie senden Nachrichten per Funk ins Netz. Kurz gesagt: Diese winzigen Wellen können kochen und forschen. Deshalb versteht jeder jetzt, warum dein Gerät mehr als nur kochen kann.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "adkraWtmjWc",
+  "ig_link": null,
+  "run_id": "49121860486",
+  "dauer": 41.5,
+  "stats": {}
  }
 ]
