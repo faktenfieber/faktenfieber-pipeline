@@ -442,6 +442,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-13T07:56:51.385344+01:00"
+  },
+  "2026-12-13 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49093999707",
+   "message_id": 862,
+   "titel": "Wie ein Fehlversuch das Büro revolutionierte",
+   "thema": "Klebezettel",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-13T10:44:23.254766+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDXWseaPZ_z_6NC0gkPPWn_GDFw03kAAJoIgAChzr4UG9-1wrCo4yDPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
