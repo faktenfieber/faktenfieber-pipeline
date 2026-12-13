@@ -5,5 +5,11 @@
  "kommentare_an": true,
  "ki_bilder": true,
  "max_schwierigkeit": 7.0,
+ "zeit_test_angebot": {
+  "alt": "08:00",
+  "neu": "09:00",
+  "alt_schnitt": 26.82857142857143
+ },
+ "zeit_richtung": 1,
  "auto_antworten": true
 }
