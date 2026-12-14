@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-14T07:56:59.728308+01:00"
+  },
+  "2026-12-14 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49244816680",
+   "message_id": 879,
+   "titel": "18 Mio Dollar für einen Mönchsfilm",
+   "thema": "Der Name der Rose (Film)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-14T09:37:54.902414+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDbmsfquKPwZ6m4Bmv4VW1UjSN0NpPAAKSIwACaOD5UE5OypiJdYMkPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
