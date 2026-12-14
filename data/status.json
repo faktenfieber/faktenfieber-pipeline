@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-14T11:56:56.505498+01:00"
+  },
+  "2026-12-14 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49309739256",
+   "message_id": 882,
+   "titel": "Warum der Stunttruck jede Woche scheiterte",
+   "thema": "Ein Colt für alle Fälle",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-14T15:58:14.794098+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDcWsgBAba1KZyQATb1-ax4wH0CkdrAAKmIwACaOABUeywywf2wLYiPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",

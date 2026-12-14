@@ -1,11 +1,4 @@
 {
- "10fa71f5a26944e2a93e93eb075e21.mp3": {
-  "nachweis": "„Sun and Friends“ von Ton in Ton – CC BY 3.0 – https://www.jamendo.com/track/1245192",
-  "stimmung": "sanft",
-  "tags": "female, instrumental, lounge, peaceful, piano, samples",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "cdc68c5a22b34b39833049a543e51d.mp3": {
   "nachweis": "„Les grandes marches“ von Ehma – CC BY 3.0 – https://www.jamendo.com/track/1687400",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„Wellness Oase - Leon Ard“ von Mazelo Nostra – CC BY-SA 3.0 – https://www.jamendo.com/track/1739321",
   "stimmung": "sanft",
   "tags": "instrumental, peaceful, piano, soft, speed_verylow, synthesizer",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "2c3294bc206146edaabc5b47b8888e.mp3": {
+  "nachweis": "„Candlelight“ von Jahzzar – CC BY-SA 3.0 – https://www.jamendo.com/track/954490",
+  "stimmung": "sanft",
+  "tags": "instrumental, neutral, peaceful, piano, speed_medium",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }
