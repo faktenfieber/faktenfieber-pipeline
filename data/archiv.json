@@ -4430,5 +4430,30 @@
   "run_id": "49498062049",
   "dauer": 61.7,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-15 18:00",
+  "gepostet": "2026-12-15T17:57:10.287334+01:00",
+  "titel": "Der geheime Trick hinter dem Turing‑Test",
+  "thema": "Turing-Test",
+  "hook_stil": "Mythos-Check",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 161,
+  "fan": null,
+  "frage": "Welcher Aspekt des Turing‑Tests überrascht dich am meisten?",
+  "catch": 9,
+  "faden": 7,
+  "serie": null,
+  "schwierigkeit": 5.9,
+  "modus": "fakt",
+  "text": "Viele denken, Turing prüfte Denken. Er testete, ob Maschinen uns täuschen. 1950 stellte Alan Turing das Imitationsspiel vor. Er wollte Maschinen‑Intelligenz prüfen. Ein Fragesteller schreibt Fragen an zwei Partner. Einer ist Mensch, der andere Maschine. Die Maschine gewinnt, wenn der Fragesteller nicht sicher ist, wer wer ist. Turing nannte das Experiment ursprünglich „Imitation Game“. Er ersetzte damit die Frage „Können Maschinen denken?“. Er sagte, bis 2000 könnte ein Computer Menschen zu 70 % täuschen. Das blieb unerreicht. Philosophen wie John Searle kritisierten. Der Test messe nur Nachahmung, nicht Bewusstsein. Trotz Kritik bleibt er das bekannteste Werkzeug. Er wird für KI‑Diskussionen genutzt. Kurz gesagt: Der Turing‑Test fragt nicht, was eine Maschine weiß. Er fragt, ob sie uns täuschen kann. Das ist der Grund, warum der Test bis heute fasziniert.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "sSDCvd2tI_w",
+  "ig_link": null,
+  "run_id": "49563732576",
+  "dauer": 55.1,
+  "stats": {}
  }
 ]
