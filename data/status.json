@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-15T11:57:10.781035+01:00"
+  },
+  "2026-12-15 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49563732576",
+   "message_id": 894,
+   "titel": "Der geheime Trick hinter dem Turing‑Test",
+   "thema": "Turing-Test",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-15T15:36:09.845380+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDfWshUFkSD9e__ziwarMrIlFUgEUfAAKSHwAC_BUJUYIV_4nxZ0C0PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
