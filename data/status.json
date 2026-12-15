@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-15T07:56:51.122753+01:00"
+  },
+  "2026-12-15 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49498062049",
+   "message_id": 890,
+   "titel": "Nixon sprach diese Mondrede nie",
+   "thema": "Deepfake",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-15T09:33:26.915117+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDeWsg-1aD-BajoYa-PfbwVZlDQ4ojAAIRHwAC_BUJUf-Tfv_3g4QpPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
