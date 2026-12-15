@@ -4409,5 +4409,30 @@
   "run_id": "49400336255",
   "dauer": 56.3,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-15 12:00",
+  "gepostet": "2026-12-15T11:57:10.781903+01:00",
+  "titel": "Nixon sprach diese Mondrede nie",
+  "thema": "Deepfake",
+  "hook_stil": "Frage",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 160,
+  "fan": null,
+  "frage": "Welches Deepfake‑Beispiel hat dich am meisten schockiert?",
+  "catch": 9,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 4.2,
+  "modus": "fakt",
+  "text": "Nixon hielt diese Mondrede nie. Ein Deepfake kopiert ein Gesicht. Es sieht echt aus. KI lernt aus vielen Bildern. Sie baut neue Bilder. GANs waren der große Schritt. Sie kamen Mitte der 2010er. 2017 hieß Deepfake nur: KI macht das Bild. Seit 2022 zählt auch: KI verändert das Bild. Deepfakes tauschen Gesichter. Sie kopieren auch Stimmen. Manchmal kopieren sie sogar Körperbewegungen. Das ist schwer zu erkennen. Politiker wurden schon in falschen Videos gezeigt. Das ist gefährlich. Ein Team ließ Nixon eine Mondrede sprechen. Er hat sie nie gehalten. Ab 2026 muss die EU Deepfakes kennzeichnen. Das ist neu. Kurz gesagt: Deepfakes sind KI-Bilder. Sie wirken echt, sind aber falsch. Genau deshalb fragt sich jeder:",
+  "stunde": "12",
+  "ig": null,
+  "yt": "Fj74ffLH8t4",
+  "ig_link": null,
+  "run_id": "49498062049",
+  "dauer": 61.7,
+  "stats": {}
  }
 ]
