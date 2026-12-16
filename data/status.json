@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-16T11:57:17.976566+01:00"
+  },
+  "2026-12-16 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49820447054",
+   "message_id": 905,
+   "titel": "Der kleinste Raptor mit Sanduhr‑Kamm",
+   "thema": "Invictibellatrix",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-16T15:35:06.493431+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDiGsioZnhdzq-QnFIXzV7NoIEB6zwAAJHHwAC_BUZUeb39iN_rIGiPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
