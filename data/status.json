@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-15T17:57:10.285979+01:00"
+  },
+  "2026-12-16 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49686764176",
+   "message_id": 897,
+   "titel": "Warum Nessie 1973‑74 kein Monster war",
+   "thema": "Nessie",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-16T01:51:12.140186+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDgGsh4H8pLgfWy8p34h8QGwrcCDUMAAJmJAAC_BURUXB9Jh5X8yODPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
