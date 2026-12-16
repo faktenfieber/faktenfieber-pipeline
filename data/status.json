@@ -420,6 +420,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-16T07:57:09.603934+01:00"
+  },
+  "2026-12-16 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49753993882",
+   "message_id": 902,
+   "titel": "Der 1.200‑Jahre‑alte Fluss‑Stein unter Wasser",
+   "thema": "Baiheliang",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-16T09:34:46.307440+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDhWsiTSWc2OukS9ohS4zlNvhF0YYeAAK1JAAC_BURUUrpp9cUfzryPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
