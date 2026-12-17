@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-16T17:57:26.390633+01:00"
+  },
+  "2026-12-17 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "49976237988",
+   "message_id": 908,
+   "titel": "£5 Millionen Darts‑Turnier im Great Hall",
+   "thema": "PDC World Darts Championship 2027",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-17T05:36:27.647395+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDi2sjZsvmgqb_eSUmDBPubpQlr6U_AAJnIQACPG0gUXdXIirTGB5zPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
