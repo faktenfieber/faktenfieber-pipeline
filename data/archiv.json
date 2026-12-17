@@ -4545,5 +4545,30 @@
   "run_id": "49976237988",
   "dauer": 75.2,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-17 12:00",
+  "gepostet": "2026-12-17T11:56:58.983884+01:00",
+  "titel": "Mehr als die Hälfte der Bienen droht zu",
+  "thema": "Bienensterben",
+  "hook_stil": "Mythos-Check",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 166,
+  "fan": null,
+  "frage": "Welches Bienen‑Problem überrascht dich am meisten?",
+  "catch": 8,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 6.8,
+  "modus": "fakt",
+  "text": "Mehr als die Hälfte der deutschen Bienenarten ist gefährdet. Das gilt nur für Wildbienen. Honigbienen sind Ausnahmen. In Deutschland sank die Zahl der Bienenstöcke von 2 auf 0,7 Mio. Seit 2007 melden Imker leere Stöcke ohne tote Bienen. Dieses Phänomen heißt Colony Collapse Disorder, kurz CCD. Mögliche Ursachen: Milben, Pestizide oder unbekannte Faktoren. Forscher kennen die genauen Gründe noch nicht. 2015 gab es 670 000 Stöcke, 2022 fast 1 Mio. Weltweit stiegen Bienenvölker von 1990 bis 2021 um 47 % auf 102 Mio. Es gibt mehr Bienen, aber viele Arten bleiben bedroht. Kurz: Wildbienen kämpfen, Honigbienen überleben dank Imker. Das erklärt, warum über die Hälfte der deutschen Bienenarten bereits auf der Roten Liste steht.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "_MNaoXNZe5s",
+  "ig_link": null,
+  "run_id": "50010781584",
+  "dauer": 64.2,
+  "stats": {}
  }
 ]
