@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-17T07:57:06.626354+01:00"
+  },
+  "2026-12-17 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50010781584",
+   "message_id": 912,
+   "titel": "Mehr als die Hälfte der Bienen droht zu",
+   "thema": "Bienensterben",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-17T09:42:43.717349+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDj2sjoIOep-TpRE-UugMMabM7dm1vAAKOIQACPG0gUZqK2tBBvH9DPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
