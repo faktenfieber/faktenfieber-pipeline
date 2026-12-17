@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-17T11:56:58.982904+01:00"
+  },
+  "2026-12-17 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50040426744",
+   "message_id": 915,
+   "titel": "20 m Megalodon mit 182 kN Biss!",
+   "thema": "Megalodon",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-17T12:23:20.521492+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDkmsjxiesW_S5sBLVimJhSWEQqibTAALaIQACPG0gUbB4XVYMQLaIPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
