@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-17T17:56:54.470715+01:00"
+  },
+  "2026-12-18 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50137640566",
+   "message_id": 918,
+   "titel": "330 Meter reines Eisen – das wahre Geheimnis",
+   "thema": "Eiffelturm",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-17T20:31:52.160270+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDlWskOKeP3x74Ji_qtsIF1qV1b_I8AAKfJgACPG0oUccdw0f5xzorPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
