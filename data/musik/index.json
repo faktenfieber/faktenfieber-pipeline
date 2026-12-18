@@ -1,11 +1,4 @@
 {
- "8e2ea12ab6ac43adacd09c53e37a08.mp3": {
-  "nachweis": "„Silent dreams“ von zero-project – CC BY 3.0 – https://www.jamendo.com/track/1640796",
-  "stimmung": "mystisch",
-  "tags": "acousticguitar, atmospheric, cinematic, dreamy, instrumental, neutral",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "521b7b8f812c4cb78e61cfba0172a7.mp3": {
   "nachweis": "„The Sea&rsquo;s Gentle Breath“ von Adam Lullaby – CC BY 3.0 – https://www.jamendo.com/track/2327031",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„L'amitié“ von YMERE – CC BY-SA 2.0 – https://www.jamendo.com/track/664366",
   "stimmung": "sanft",
   "tags": "instrumental, peaceful, piano, soft, speed_medium, strings",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "cdc12479a52948069cfae7cc3c0ba1.mp3": {
+  "nachweis": "„29“ von Nostalgic Story – CC BY-SA 3.0 – https://www.jamendo.com/track/1340228",
+  "stimmung": "sanft",
+  "tags": "ambients, instrumental, neutral, soft, speed_medium",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }

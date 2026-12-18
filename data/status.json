@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-18T17:57:18.096788+01:00"
+  },
+  "2026-12-19 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50370080522",
+   "message_id": 927,
+   "titel": "Warum Paul Atreides fast 20 Jahre herrschte",
+   "thema": "Dune: Part Three",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-18T20:22:59.721985+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDnmsliBPIOXC2eUyACJ8pe9cqapyuAAInSQACeYEwUfeQSteDafYGPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
