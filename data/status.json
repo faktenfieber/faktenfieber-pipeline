@@ -456,6 +456,21 @@
    "verworfen": [],
    "tg_file": "BAACAgQAAxkDAAIDmGsk8dxy6TaBmQ7gQofwbcCZRbToAAM1AAJ5gShRwcNN8zU53kA9BA",
    "modus": "fakt"
+  },
+  "2026-12-18 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50279760111",
+   "message_id": 923,
+   "titel": "Wie Doom das Universum zerreißt",
+   "thema": "Avengers: Doomsday",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-18T11:56:08.785177+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDmmslEUjESpR8aT_TgBBnUoEbqODkAAI7NQACeYEoUfrvd6lRp2GzPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
