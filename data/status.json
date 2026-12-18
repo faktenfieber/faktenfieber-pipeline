@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-18T07:57:13.348083+01:00"
+  },
+  "2026-12-18 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50257446703",
+   "message_id": 921,
+   "titel": "500 rote Mauritius‑Stempel 1847",
+   "thema": "Rote und Blaue Mauritius",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-18T09:42:05.310724+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDmGsk8dxy6TaBmQ7gQofwbcCZRbToAAM1AAJ5gShRwcNN8zU53kA9BA",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
