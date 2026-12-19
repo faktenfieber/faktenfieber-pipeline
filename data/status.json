@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-19T07:57:27.191015+01:00"
+  },
+  "2026-12-19 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50465574180",
+   "message_id": 931,
+   "titel": "Wie ein Kinderfilm 1982 zum TV‑Kult wurde",
+   "thema": "Der kleine Lord (1980)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-19T09:39:49.319550+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDomsmQtQ6cZty8PPXpsyhMlCtKaatAAIzSgACeYEwUSaBRlDwRtH0PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
