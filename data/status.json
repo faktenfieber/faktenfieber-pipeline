@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-19T11:57:31.659175+01:00"
+  },
+  "2026-12-19 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50499194185",
+   "message_id": 934,
+   "titel": "19‑Jähriger erobert den Deutschen Filmpreis",
+   "thema": "Frederick Lau",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-19T15:41:46.243247+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDpWsml6nInhNtWWC6-KfkoHyTQQJpAALSIAACeYE4Uefk3ktWY9QMPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
