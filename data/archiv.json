@@ -2291,11 +2291,8 @@
   "ig_link": null,
   "run_id": "44458821510",
   "dauer": 35.4,
-  "stats": {
-   "yt_aufrufe": 1011,
-   "yt_likes": 8
-  },
-  "punkte": 58.5,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-19T07:06:09.743517+01:00"
  },
  {
@@ -2326,7 +2323,7 @@
    "yt_likes": 1
   },
   "punkte": 21.7,
-  "stats_am": "2026-12-19T07:06:09.743522+01:00"
+  "stats_am": "2026-12-19T07:57:28.482711+01:00"
  },
  {
   "slot": "2026-11-19 18:00",
@@ -2356,7 +2353,7 @@
    "yt_likes": 10
   },
   "punkte": 61.0,
-  "stats_am": "2026-12-19T07:06:09.743525+01:00"
+  "stats_am": "2026-12-19T07:57:28.482720+01:00"
  },
  {
   "slot": "2026-11-20 08:00",
@@ -2386,7 +2383,7 @@
    "yt_likes": 1
   },
   "punkte": 6.0,
-  "stats_am": "2026-12-19T07:06:09.743529+01:00"
+  "stats_am": "2026-12-19T07:57:28.482724+01:00"
  },
  {
   "slot": "2026-11-20 12:00",
@@ -2416,7 +2413,7 @@
    "yt_likes": 14
   },
   "punkte": 71.7,
-  "stats_am": "2026-12-19T07:06:09.743532+01:00"
+  "stats_am": "2026-12-19T07:57:28.482726+01:00"
  },
  {
   "slot": "2026-11-20 18:00",
@@ -2446,7 +2443,7 @@
    "yt_likes": 17
   },
   "punkte": 72.2,
-  "stats_am": "2026-12-19T07:06:09.743536+01:00"
+  "stats_am": "2026-12-19T07:57:28.482728+01:00"
  },
  {
   "slot": "2026-11-21 08:00",
@@ -2476,7 +2473,7 @@
    "yt_likes": 2
   },
   "punkte": 12.9,
-  "stats_am": "2026-12-19T07:06:09.743541+01:00"
+  "stats_am": "2026-12-19T07:57:28.482730+01:00"
  },
  {
   "slot": "2026-11-21 12:00",
@@ -2506,7 +2503,7 @@
    "yt_likes": 4
   },
   "punkte": 26.2,
-  "stats_am": "2026-12-19T07:06:09.743544+01:00"
+  "stats_am": "2026-12-19T07:57:28.482734+01:00"
  },
  {
   "slot": "2026-11-21 18:00",
@@ -2536,7 +2533,7 @@
    "yt_likes": 4
   },
   "punkte": 23.7,
-  "stats_am": "2026-12-19T07:06:09.743547+01:00"
+  "stats_am": "2026-12-19T07:57:28.482736+01:00"
  },
  {
   "slot": "2026-11-22 08:00",
@@ -2566,7 +2563,7 @@
    "yt_likes": 2
   },
   "punkte": 31.1,
-  "stats_am": "2026-12-19T07:06:09.743551+01:00"
+  "stats_am": "2026-12-19T07:57:28.482738+01:00"
  },
  {
   "slot": "2026-11-22 12:00",
@@ -2596,7 +2593,7 @@
    "yt_likes": 1
   },
   "punkte": 9.9,
-  "stats_am": "2026-12-19T07:06:09.743554+01:00"
+  "stats_am": "2026-12-19T07:57:28.482740+01:00"
  },
  {
   "slot": "2026-11-22 18:00",
@@ -2626,7 +2623,7 @@
    "yt_likes": 2
   },
   "punkte": 47.6,
-  "stats_am": "2026-12-19T07:06:09.743557+01:00"
+  "stats_am": "2026-12-19T07:57:28.482742+01:00"
  },
  {
   "slot": "2026-11-23 08:00",
@@ -2656,7 +2653,7 @@
    "yt_likes": 0
   },
   "punkte": 0.8,
-  "stats_am": "2026-12-19T07:06:09.743560+01:00"
+  "stats_am": "2026-12-19T07:57:28.482744+01:00"
  },
  {
   "slot": "2026-11-23 12:00",
@@ -2686,7 +2683,7 @@
    "yt_likes": 3
   },
   "punkte": 6.9,
-  "stats_am": "2026-12-19T07:06:09.743562+01:00"
+  "stats_am": "2026-12-19T07:57:28.482746+01:00"
  },
  {
   "slot": "2026-11-23 18:00",
@@ -2716,7 +2713,7 @@
    "yt_likes": 2
   },
   "punkte": 4.7,
-  "stats_am": "2026-12-19T07:06:09.743565+01:00"
+  "stats_am": "2026-12-19T07:57:28.482747+01:00"
  },
  {
   "slot": "2026-11-24 08:00",
@@ -2746,7 +2743,7 @@
    "yt_likes": 0
   },
   "punkte": 2.6,
-  "stats_am": "2026-12-19T07:06:09.743568+01:00"
+  "stats_am": "2026-12-19T07:57:28.482749+01:00"
  },
  {
   "slot": "2026-11-24 12:00",
@@ -2776,7 +2773,7 @@
    "yt_likes": 1
   },
   "punkte": 2.1,
-  "stats_am": "2026-12-19T07:06:09.743570+01:00"
+  "stats_am": "2026-12-19T07:57:28.482751+01:00"
  },
  {
   "slot": "2026-11-24 18:00",
@@ -2806,7 +2803,7 @@
    "yt_likes": 1
   },
   "punkte": 2.5,
-  "stats_am": "2026-12-19T07:06:09.743573+01:00"
+  "stats_am": "2026-12-19T07:57:28.482752+01:00"
  },
  {
   "slot": "2026-11-25 08:00",
@@ -2836,7 +2833,7 @@
    "yt_likes": 5
   },
   "punkte": 52.5,
-  "stats_am": "2026-12-19T07:06:09.743576+01:00"
+  "stats_am": "2026-12-19T07:57:28.482754+01:00"
  },
  {
   "slot": "2026-11-25 12:00",
@@ -2866,7 +2863,7 @@
    "yt_likes": 9
   },
   "punkte": 54.6,
-  "stats_am": "2026-12-19T07:06:09.743580+01:00"
+  "stats_am": "2026-12-19T07:57:28.482756+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -2896,7 +2893,7 @@
    "yt_likes": 13
   },
   "punkte": 44.2,
-  "stats_am": "2026-12-19T07:06:09.743582+01:00"
+  "stats_am": "2026-12-19T07:57:28.482757+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -2926,7 +2923,7 @@
    "yt_likes": 0
   },
   "punkte": 0.4,
-  "stats_am": "2026-12-19T07:06:09.743585+01:00"
+  "stats_am": "2026-12-19T07:57:28.482759+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -2956,7 +2953,7 @@
    "yt_likes": 20
   },
   "punkte": 90.4,
-  "stats_am": "2026-12-19T07:06:09.743588+01:00"
+  "stats_am": "2026-12-19T07:57:28.482760+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2986,7 +2983,7 @@
    "yt_likes": 1
   },
   "punkte": 7.1,
-  "stats_am": "2026-12-19T07:06:09.743591+01:00"
+  "stats_am": "2026-12-19T07:57:28.482762+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -3016,7 +3013,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-19T07:06:09.743593+01:00"
+  "stats_am": "2026-12-19T07:57:28.482763+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -3046,7 +3043,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-19T07:06:09.743596+01:00"
+  "stats_am": "2026-12-19T07:57:28.482765+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3076,7 +3073,7 @@
    "yt_likes": 1
   },
   "punkte": 47.2,
-  "stats_am": "2026-12-19T07:06:09.743598+01:00"
+  "stats_am": "2026-12-19T07:57:28.482766+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3106,7 +3103,7 @@
    "yt_likes": 10
   },
   "punkte": 57.2,
-  "stats_am": "2026-12-19T07:06:09.743601+01:00"
+  "stats_am": "2026-12-19T07:57:28.482768+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3136,7 +3133,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-19T07:06:09.743604+01:00"
+  "stats_am": "2026-12-19T07:57:28.482769+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3166,7 +3163,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-19T07:06:09.743606+01:00"
+  "stats_am": "2026-12-19T07:57:28.482771+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3196,7 +3193,7 @@
    "yt_likes": 8
   },
   "punkte": 39.4,
-  "stats_am": "2026-12-19T07:06:09.743609+01:00"
+  "stats_am": "2026-12-19T07:57:28.482772+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3226,7 +3223,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-19T07:06:09.743612+01:00"
+  "stats_am": "2026-12-19T07:57:28.482774+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3256,7 +3253,7 @@
    "yt_likes": 3
   },
   "punkte": 20.2,
-  "stats_am": "2026-12-19T07:06:09.743615+01:00"
+  "stats_am": "2026-12-19T07:57:28.482776+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -4656,6 +4653,31 @@
   "ig_link": null,
   "run_id": "50279760111",
   "dauer": 60.7,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-19 08:00",
+  "gepostet": "2026-12-19T07:57:27.191696+01:00",
+  "titel": "Warum Paul Atreides fast 20 Jahre herrschte",
+  "thema": "Dune: Part Three",
+  "hook_stil": "Mythos-Check",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 171,
+  "fan": null,
+  "frage": "Welches Detail aus Dune Part Three würdest du am liebsten im Kino erleben?",
+  "catch": 9,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 6.2,
+  "modus": "fakt",
+  "text": "Paul Atreides regierte 19 Jahre – fast 20 nach seiner Thronbesteigung. Der Film spielt fast 20 Jahre nach Pauls Thronbesteigung. In dieser Zeit hat Paul fast das gesamte Universum erobert. Doch er fühlt sich schuldig für 61 Milliarden Tote. Deshalb zieht er sich zurück und lässt Alia regieren. Währenddessen führt Chani mit ihren Kindern einen Widerstand auf Arrakis. Irulan schließt sich einer Verschwörung an, das Spice zurückzuerobern. Die Bösewichte planen, einen Sandwurm zu schmuggeln. Dune: Part Three hatte Premiere am 2. Dezember 2026 in L.A. Der Kinostart in den USA war am 18. Dezember 2026. Der Film dauert exakt 150 Minuten. Am Ende verlässt Paul die Zivilisation und ruft einen Wurm herbei. Leto II und Ghanima sitzen zusammen auf einer Düne. Das ist der Grund, warum Paul Atreides 19 Jahre regierte.",
+  "stunde": "08",
+  "ig": null,
+  "yt": "OiR24k3YoqA",
+  "ig_link": null,
+  "run_id": "50370080522",
+  "dauer": 72.0,
   "stats": {}
  }
 ]
