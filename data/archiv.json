@@ -2345,11 +2345,8 @@
   "ig_link": null,
   "run_id": "44544532650",
   "dauer": 49.2,
-  "stats": {
-   "yt_aufrufe": 1020,
-   "yt_likes": 10
-  },
-  "punkte": 61.0,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-19T17:41:09.015003+01:00"
  },
  {
@@ -4700,6 +4697,31 @@
   "ig_link": null,
   "run_id": "50465574180",
   "dauer": 61.4,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-19 18:00",
+  "gepostet": "2026-12-19T17:57:33.027713+01:00",
+  "titel": "19‑Jähriger erobert den Deutschen Filmpreis",
+  "thema": "Frederick Lau",
+  "hook_stil": "Zeitsprung",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 173,
+  "fan": null,
+  "frage": "Welcher Moment aus Frederick Laus Karriere überrascht dich am meisten?",
+  "catch": 8,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 5.1,
+  "modus": "fakt",
+  "text": "Ein 19‑jähriger Schüler gewann 2008 den Deutschen Filmpreis – wie? Der Grund: Er spielte Tim in \"Die Welle\" und gewann den Deutschen Filmpreis. Warum das krass ist? Der Film basiert auf einem Bestseller‑Roman über Gruppendruck. Nur ein Jahr später, 2009, war er bereits in über 50 Rollen aktiv. Seit 2000 hat er über fünfzig Rollen in Film und TV gespielt. Im selben Jahr erhielt er den Undine Award – ein Preis für junge Talente. 2011 folgte der Grimme‑Preis für seine Hauptrolle in \"Neue Vahr Süd\". Das heißt konkret: Er ist einer der wenigen, die beide Top‑Preise gewonnen haben. 2015 kam der zweite Deutsche Filmpreis, diesmal als bester Hauptdarsteller für \"Victoria\". 2018 erschien das Buch \"Zusammen sind wir Könige\" gemeinsam mit Kida Khodr Ramadan. 2026 eröffneten er und seine Frau einen veganen Dönerladen in Kreuzberg. Und genau das war erst der Anfang seiner preisgekrönten Karriere.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "YRwUBohXGvg",
+  "ig_link": null,
+  "run_id": "50499194185",
+  "dauer": 69.8,
   "stats": {}
  }
 ]
