@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-19T17:57:33.026813+01:00"
+  },
+  "2026-12-20 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50526436673",
+   "message_id": 937,
+   "titel": "Franzose gründet Königreich in Chile 1860",
+   "thema": "Königreich von Araukanien und Patagonien",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-19T20:00:17.521862+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDqGsm1ECAZy4TRuKg1-GnbHxlJse3AAKcIQACeYE4UbGNMwIDkKNSPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
