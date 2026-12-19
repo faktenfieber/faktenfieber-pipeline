@@ -2318,11 +2318,8 @@
   "ig_link": null,
   "run_id": "44488219563",
   "dauer": 56.6,
-  "stats": {
-   "yt_aufrufe": 414,
-   "yt_likes": 1
-  },
-  "punkte": 21.7,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-19T11:41:09.198590+01:00"
  },
  {
@@ -4678,6 +4675,31 @@
   "ig_link": null,
   "run_id": "50370080522",
   "dauer": 72.0,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-19 12:00",
+  "gepostet": "2026-12-19T11:57:31.660047+01:00",
+  "titel": "Wie ein Kinderfilm 1982 zum TV‑Kult wurde",
+  "thema": "Der kleine Lord (1980)",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 172,
+  "fan": null,
+  "frage": "Welches überraschende Film‑Detail würdest du beim nächsten Mal erzählen?",
+  "catch": 9,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 3.1,
+  "modus": "fakt",
+  "text": "Ein vergessener Kinderfilm wurde zum jährlichen ARD‑Hit. 1980 machte die BBC ein Fernseh‑Drama für die Weihnachtszeit. Ricky Schroder spielt den kleinen Cedric, Alec Guinness den Earl. Cedrics Mutter darf nicht im Schloss wohnen. Sie bekommt ein Haus und Geld. Der Earl sieht Cedric nur als Erben. Seine anderen Söhne sind tot. Cedric schenkt Hobbs eine gravierte Golduhr. Ein falscher Anspruch entsteht. Minna Errol sagt, ihr Sohn sei Erbe. Dick Tipton erkennt Minna von einem Zeitungsfoto, sie ist die Ex‑Frau seines Bruders. Der Earl lässt die Mutter nicht ins Schloss, gibt ihr ein Haus und feiert ein Fest. Seit 1982 läuft der Film oft am Freitag vor Weihnachten im ARD. Dreharbeiten waren in Shepperton Studios und am Belvoir Castle in England. Deshalb wird er jedes Jahr zum ARD‑Hit.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "nGhu5y6pfIU",
+  "ig_link": null,
+  "run_id": "50465574180",
+  "dauer": 61.4,
   "stats": {}
  }
 ]
