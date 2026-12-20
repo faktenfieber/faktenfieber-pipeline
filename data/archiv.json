@@ -2372,11 +2372,8 @@
   "ig_link": null,
   "run_id": "44674888723",
   "dauer": 63.1,
-  "stats": {
-   "yt_aufrufe": 101,
-   "yt_likes": 1
-  },
-  "punkte": 6.0,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-20T07:06:11.220436+01:00"
  },
  {
@@ -2407,7 +2404,7 @@
    "yt_likes": 14
   },
   "punkte": 71.7,
-  "stats_am": "2026-12-20T07:06:11.220447+01:00"
+  "stats_am": "2026-12-20T07:57:15.908282+01:00"
  },
  {
   "slot": "2026-11-20 18:00",
@@ -2437,7 +2434,7 @@
    "yt_likes": 17
   },
   "punkte": 72.2,
-  "stats_am": "2026-12-20T07:06:11.220449+01:00"
+  "stats_am": "2026-12-20T07:57:15.908298+01:00"
  },
  {
   "slot": "2026-11-21 08:00",
@@ -2467,7 +2464,7 @@
    "yt_likes": 2
   },
   "punkte": 12.9,
-  "stats_am": "2026-12-20T07:06:11.220451+01:00"
+  "stats_am": "2026-12-20T07:57:15.908303+01:00"
  },
  {
   "slot": "2026-11-21 12:00",
@@ -2497,7 +2494,7 @@
    "yt_likes": 4
   },
   "punkte": 26.2,
-  "stats_am": "2026-12-20T07:06:11.220454+01:00"
+  "stats_am": "2026-12-20T07:57:15.908308+01:00"
  },
  {
   "slot": "2026-11-21 18:00",
@@ -2527,7 +2524,7 @@
    "yt_likes": 4
   },
   "punkte": 23.7,
-  "stats_am": "2026-12-20T07:06:11.220455+01:00"
+  "stats_am": "2026-12-20T07:57:15.908311+01:00"
  },
  {
   "slot": "2026-11-22 08:00",
@@ -2557,7 +2554,7 @@
    "yt_likes": 2
   },
   "punkte": 31.1,
-  "stats_am": "2026-12-20T07:06:11.220457+01:00"
+  "stats_am": "2026-12-20T07:57:15.908315+01:00"
  },
  {
   "slot": "2026-11-22 12:00",
@@ -2587,7 +2584,7 @@
    "yt_likes": 1
   },
   "punkte": 9.9,
-  "stats_am": "2026-12-20T07:06:11.220461+01:00"
+  "stats_am": "2026-12-20T07:57:15.908319+01:00"
  },
  {
   "slot": "2026-11-22 18:00",
@@ -2617,7 +2614,7 @@
    "yt_likes": 2
   },
   "punkte": 47.6,
-  "stats_am": "2026-12-20T07:06:11.220463+01:00"
+  "stats_am": "2026-12-20T07:57:15.908323+01:00"
  },
  {
   "slot": "2026-11-23 08:00",
@@ -2647,7 +2644,7 @@
    "yt_likes": 0
   },
   "punkte": 0.8,
-  "stats_am": "2026-12-20T07:06:11.220465+01:00"
+  "stats_am": "2026-12-20T07:57:15.908327+01:00"
  },
  {
   "slot": "2026-11-23 12:00",
@@ -2677,7 +2674,7 @@
    "yt_likes": 3
   },
   "punkte": 6.9,
-  "stats_am": "2026-12-20T07:06:11.220467+01:00"
+  "stats_am": "2026-12-20T07:57:15.908330+01:00"
  },
  {
   "slot": "2026-11-23 18:00",
@@ -2707,7 +2704,7 @@
    "yt_likes": 2
   },
   "punkte": 4.7,
-  "stats_am": "2026-12-20T07:06:11.220469+01:00"
+  "stats_am": "2026-12-20T07:57:15.908333+01:00"
  },
  {
   "slot": "2026-11-24 08:00",
@@ -2737,7 +2734,7 @@
    "yt_likes": 0
   },
   "punkte": 2.6,
-  "stats_am": "2026-12-20T07:06:11.220471+01:00"
+  "stats_am": "2026-12-20T07:57:15.908336+01:00"
  },
  {
   "slot": "2026-11-24 12:00",
@@ -2767,7 +2764,7 @@
    "yt_likes": 1
   },
   "punkte": 2.1,
-  "stats_am": "2026-12-20T07:06:11.220472+01:00"
+  "stats_am": "2026-12-20T07:57:15.908339+01:00"
  },
  {
   "slot": "2026-11-24 18:00",
@@ -2797,7 +2794,7 @@
    "yt_likes": 1
   },
   "punkte": 2.5,
-  "stats_am": "2026-12-20T07:06:11.220474+01:00"
+  "stats_am": "2026-12-20T07:57:15.908343+01:00"
  },
  {
   "slot": "2026-11-25 08:00",
@@ -2827,7 +2824,7 @@
    "yt_likes": 5
   },
   "punkte": 52.5,
-  "stats_am": "2026-12-20T07:06:11.220475+01:00"
+  "stats_am": "2026-12-20T07:57:15.908346+01:00"
  },
  {
   "slot": "2026-11-25 12:00",
@@ -2857,7 +2854,7 @@
    "yt_likes": 9
   },
   "punkte": 54.6,
-  "stats_am": "2026-12-20T07:06:11.220477+01:00"
+  "stats_am": "2026-12-20T07:57:15.908349+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -2887,7 +2884,7 @@
    "yt_likes": 13
   },
   "punkte": 44.2,
-  "stats_am": "2026-12-20T07:06:11.220479+01:00"
+  "stats_am": "2026-12-20T07:57:15.908352+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -2917,7 +2914,7 @@
    "yt_likes": 0
   },
   "punkte": 0.4,
-  "stats_am": "2026-12-20T07:06:11.220481+01:00"
+  "stats_am": "2026-12-20T07:57:15.908355+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -2947,7 +2944,7 @@
    "yt_likes": 20
   },
   "punkte": 90.7,
-  "stats_am": "2026-12-20T07:06:11.220483+01:00"
+  "stats_am": "2026-12-20T07:57:15.908359+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2977,7 +2974,7 @@
    "yt_likes": 1
   },
   "punkte": 7.1,
-  "stats_am": "2026-12-20T07:06:11.220484+01:00"
+  "stats_am": "2026-12-20T07:57:15.908362+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -3007,7 +3004,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-20T07:06:11.220486+01:00"
+  "stats_am": "2026-12-20T07:57:15.908365+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -3037,7 +3034,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-20T07:06:11.220488+01:00"
+  "stats_am": "2026-12-20T07:57:15.908368+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3067,7 +3064,7 @@
    "yt_likes": 1
   },
   "punkte": 47.2,
-  "stats_am": "2026-12-20T07:06:11.220489+01:00"
+  "stats_am": "2026-12-20T07:57:15.908371+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3097,7 +3094,7 @@
    "yt_likes": 10
   },
   "punkte": 57.2,
-  "stats_am": "2026-12-20T07:06:11.220491+01:00"
+  "stats_am": "2026-12-20T07:57:15.908374+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3127,7 +3124,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-20T07:06:11.220493+01:00"
+  "stats_am": "2026-12-20T07:57:15.908377+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3157,7 +3154,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-20T07:06:11.220495+01:00"
+  "stats_am": "2026-12-20T07:57:15.908380+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3187,7 +3184,7 @@
    "yt_likes": 8
   },
   "punkte": 39.7,
-  "stats_am": "2026-12-20T07:06:11.220496+01:00"
+  "stats_am": "2026-12-20T07:57:15.908383+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3217,7 +3214,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-20T07:06:11.220498+01:00"
+  "stats_am": "2026-12-20T07:57:15.908387+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3247,7 +3244,7 @@
    "yt_likes": 3
   },
   "punkte": 20.2,
-  "stats_am": "2026-12-20T07:06:11.220500+01:00"
+  "stats_am": "2026-12-20T07:57:15.908390+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -4722,6 +4719,31 @@
   "ig_link": null,
   "run_id": "50499194185",
   "dauer": 69.8,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-20 08:00",
+  "gepostet": "2026-12-20T07:57:14.648680+01:00",
+  "titel": "Franzose gründet Königreich in Chile 1860",
+  "thema": "Königreich von Araukanien und Patagonien",
+  "hook_stil": "Wusstest du",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 174,
+  "fan": null,
+  "frage": "Welcher Teil dieser Geschichte überrascht dich am meisten?",
+  "catch": 8,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 6.9,
+  "modus": "fakt",
+  "text": "Ein Franzose erklärte 1860 Chile zu seinem Königreich! Er hieß Orélie Antoine de Tounens und rief im 19. Jahrhundert ein Königreich in Südamerika aus. Er machte Perquenco zur Hauptstadt und ließ Münzen prägen. Einige Mapuche‑Anführer wählten ihn als Oberhaupt. Chile nahm ihn im Januar 1862 fest. Ein Gericht erklärte ihn für verrückt. Im Oktober 1862 wurde er per Schiff nach Frankreich gebracht. Tounens versuchte dreimal wieder zu kommen. Jedes Mal wurde er ausgewiesen. 1878 starb er in Armut in Tourtoirac, Frankreich. Später nahmen andere Männer den Titel an, z. B. Aquiles I. und Philippe Boiry. Heute gilt das Reich als Erfindung ohne echte Gesetze. Viele Menschen reden noch gern über dieses verrückte Abenteuer. Und genau deshalb beginnt diese Geschichte hier:",
+  "stunde": "08",
+  "ig": null,
+  "yt": "ZMErLBeDUf4",
+  "ig_link": null,
+  "run_id": "50526436673",
+  "dauer": 66.6,
   "stats": {}
  }
 ]
