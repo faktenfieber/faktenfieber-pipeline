@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-20T11:57:08.295845+01:00"
+  },
+  "2026-12-20 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50637754331",
+   "message_id": 947,
+   "titel": "Held ist tot, Krimi läuft weiter",
+   "thema": "München Mord",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-20T15:34:33.484294+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDsmsn53h2JO7K16lxQyi2z-lprruJAAKKIwACCvI4UcrJcZ5d0f2xPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
