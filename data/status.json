@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-20T17:57:53.663748+01:00"
+  },
+  "2026-12-21 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50666085212",
+   "message_id": 954,
+   "titel": "13 Tote durch einen Truck – das wahre Grauen",
+   "thema": "Anschlag auf den Berliner Weihnachtsmarkt an der Gedächtniskirche",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-20T19:59:08.192964+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDuWsoJXv4AAEbNr_pS9J67LURo36ajwAC3SUAAgryQFEMkbTpMBebQD0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
