@@ -2426,11 +2426,8 @@
   "ig_link": null,
   "run_id": "44754147727",
   "dauer": 53.4,
-  "stats": {
-   "yt_aufrufe": 1103,
-   "yt_likes": 17
-  },
-  "punkte": 72.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-20T17:41:09.339474+01:00"
  },
  {
@@ -4766,6 +4763,31 @@
   "ig_link": null,
   "run_id": "50608875442",
   "dauer": 66.4,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-20 18:00",
+  "gepostet": "2026-12-20T17:57:53.664702+01:00",
+  "titel": "Held ist tot, Krimi läuft weiter",
+  "thema": "München Mord",
+  "hook_stil": "Stell dir vor",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 176,
+  "fan": null,
+  "frage": "Welcher Krimafaktor begeistert dich am meisten?",
+  "catch": 9,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 6.6,
+  "modus": "fakt",
+  "text": "Alexander Held ist tot, aber seine Krimis laufen weiter. Die Serie startet im März 2014 und läuft seitdem ununterbrochen. Ein 90‑Minuten‑Krimi pro Folge – das ist fast ein Kinofilm. Hauptkommissar Ludwig Schaller, gespielt von Alexander Held, führt das Team. Er wird von dem Draufgänger Harald Neuhauser und der Rookie Angelika Flierl unterstützt. Der arrogante Kriminaloberrat Helmut Zangel leitet das Ermittlerteam. Im Dezember 2025 verlässt Christoph Süß die Serie, Eva Karl Faltermeier übernimmt 2026. Alexander Held starb am 12. Mai 2026, sein letzter Auftritt war in \"Das Recht auf Glück\". ZDF kündigte für Herbst 2026 zwei neue Folgen mit Heerwagen und Mittermeier an. Die DVD \"Wir sind die Neuen\" erschien am 2. Mai 2014. 2014 gewann Alexander Held den Bayerischen Fernsehpreis als bester Schauspieler. Und so erklärt sich der Widerspruch:",
+  "stunde": "18",
+  "ig": null,
+  "yt": "HXcR2dwSmIM",
+  "ig_link": null,
+  "run_id": "50637754331",
+  "dauer": 64.8,
   "stats": {}
  }
 ]
