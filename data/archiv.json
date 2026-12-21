@@ -2480,11 +2480,8 @@
   "ig_link": null,
   "run_id": "44885223063",
   "dauer": 53.9,
-  "stats": {
-   "yt_aufrufe": 445,
-   "yt_likes": 4
-  },
-  "punkte": 26.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-21T11:41:07.235646+01:00"
  },
  {
@@ -4810,6 +4807,31 @@
   "ig_link": null,
   "run_id": "50666085212",
   "dauer": 46.5,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-21 12:00",
+  "gepostet": "2026-12-21T11:57:04.647780+01:00",
+  "titel": "24 Menschen auf dem Mond – die wahre Zahl",
+  "thema": "Apollo-Programm",
+  "hook_stil": "Stell dir vor",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 178,
+  "fan": null,
+  "frage": "Welches Weltraum‑Abenteuer würdest du gerne erleben?",
+  "catch": 9,
+  "faden": 7,
+  "serie": null,
+  "schwierigkeit": 6.1,
+  "modus": "fakt",
+  "text": "Stell dir vor, 12 Menschen setzten gemeinsam Fuß auf den Mond. Das war ein US‑Projekt, das 1961 bis 1972 lief. Dafür nutzte die NASA die gigantische Saturn‑V‑Rakete. Mit ihr konnten über 100 Tonnen Nutzlast in den Weltraum. Der erste Mondflug startete 1968, Apollo 8 umkreiste den Mond erstmals. Drei Tage später sahen die Astronauten die Erde als blaue Murmel. Juli 1969 landete Apollo 11 und brachte Menschen auf die Oberfläche. Neil Armstrong sagte: „Ein kleiner Schritt für den Menschen…“ Fünf weitere Missionen folgten, die insgesamt zwölf Menschen auf den Mond gingen. Bei Apollo 13 kam es zu einer Panne im Service‑Modul. Die Besatzung nutzte das Mondlandemodul als Rettungsboot. 1972 endete das Programm, weil die Kosten zu hoch wurden.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "oZzXy5FgwaE",
+  "ig_link": null,
+  "run_id": "50760706565",
+  "dauer": 59.2,
   "stats": {}
  }
 ]
