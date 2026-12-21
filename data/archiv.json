@@ -2507,11 +2507,8 @@
   "ig_link": null,
   "run_id": "44914300459",
   "dauer": 58.8,
-  "stats": {
-   "yt_aufrufe": 394,
-   "yt_likes": 4
-  },
-  "punkte": 23.7,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-21T17:41:15.974480+01:00"
  },
  {
@@ -4832,6 +4829,31 @@
   "ig_link": null,
   "run_id": "50760706565",
   "dauer": 59.2,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-21 18:00",
+  "gepostet": "2026-12-21T17:57:22.017604+01:00",
+  "titel": "Existiert Bielefeld wirklich?",
+  "thema": "Bielefeld-Verschwörung",
+  "hook_stil": "Schock-Fakt",
+  "stimme": "Charon",
+  "quelle": "serie",
+  "folge": 179,
+  "fan": null,
+  "frage": "Welcher Teil der Bielefeld‑Mythos überrascht dich am meisten?",
+  "catch": 8,
+  "faden": 5,
+  "serie": "Mystery-Montag",
+  "schwierigkeit": 6.8,
+  "modus": "fakt",
+  "text": "Am 16. Mai 1994 startete ein Witz im Netz. Achim Held postete die Idee im Usenet. Er behauptete, Bielefeld sei nur eine Illusion. Angeblich steuert eine geheime Gruppe namens „SIE“ die Stadt. Die Theorie behauptet, Fotos seien in anderen Städten aufgenommen. Es war nur ein Scherz, keine echte Verschwörung. Im Herbst 1993 war die Autobahnabfahrt gesperrt. Heute leben über 340.000 Menschen dort. 2012 erwähnte Angela Merkel den Witz öffentlich. Die Stadt nutzt den Mythos für Werbung. 2010 erschien ein Film mit dem Titel Die Bielefeld-Verschwörung. Und genau deshalb fragen sich Menschen bis heute, ob Bielefeld wirklich existiert.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "LX_BBQzAsMM",
+  "ig_link": null,
+  "run_id": "50836202759",
+  "dauer": 55.1,
   "stats": {}
  }
 ]
