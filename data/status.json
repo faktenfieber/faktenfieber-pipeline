@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-21T07:57:31.947747+01:00"
+  },
+  "2026-12-21 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50760706565",
+   "message_id": 957,
+   "titel": "24 Menschen auf dem Mond – die wahre Zahl",
+   "thema": "Apollo-Programm",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-21T09:36:09.374374+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDvGso5PjjfsMwdX9min_SL8RTKEB9AALwIAAC7uRIUe2C91DQyHpoPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
