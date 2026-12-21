@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-21T11:57:04.646760+01:00"
+  },
+  "2026-12-21 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50836202759",
+   "message_id": 964,
+   "titel": "Existiert Bielefeld wirklich?",
+   "thema": "Bielefeld-Verschwörung",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-21T16:44:27.163053+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDw2spSVoYprlrdHKacBTU67iBCkrKAAILIwAC7uRQUZOEAwhn5wbbPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
