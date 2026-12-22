@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-22T11:57:02.344470+01:00"
+  },
+  "2026-12-22 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51053974345",
+   "message_id": 978,
+   "titel": "12 Millionen Platten, bevor er sang",
+   "thema": "Dean Martin",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-22T13:17:41.980987+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID0WsqamXtgOysj1CvUVgB5x0WMBGUAAKzKQAC7uRYUZ50wK-B6WarPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
