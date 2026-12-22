@@ -2534,11 +2534,8 @@
   "ig_link": null,
   "run_id": "44985370120",
   "dauer": 58.6,
-  "stats": {
-   "yt_aufrufe": 583,
-   "yt_likes": 2
-  },
-  "punkte": 31.1,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-22T07:06:14.646712+01:00"
  },
  {
@@ -2569,7 +2566,7 @@
    "yt_likes": 1
   },
   "punkte": 9.9,
-  "stats_am": "2026-12-22T07:06:14.646731+01:00"
+  "stats_am": "2026-12-22T07:57:06.746224+01:00"
  },
  {
   "slot": "2026-11-22 18:00",
@@ -2599,7 +2596,7 @@
    "yt_likes": 2
   },
   "punkte": 47.7,
-  "stats_am": "2026-12-22T07:06:14.646737+01:00"
+  "stats_am": "2026-12-22T07:57:06.746240+01:00"
  },
  {
   "slot": "2026-11-23 08:00",
@@ -2629,7 +2626,7 @@
    "yt_likes": 0
   },
   "punkte": 0.9,
-  "stats_am": "2026-12-22T07:06:14.646741+01:00"
+  "stats_am": "2026-12-22T07:57:06.746246+01:00"
  },
  {
   "slot": "2026-11-23 12:00",
@@ -2659,7 +2656,7 @@
    "yt_likes": 3
   },
   "punkte": 7.0,
-  "stats_am": "2026-12-22T07:06:14.646745+01:00"
+  "stats_am": "2026-12-22T07:57:06.746250+01:00"
  },
  {
   "slot": "2026-11-23 18:00",
@@ -2689,7 +2686,7 @@
    "yt_likes": 2
   },
   "punkte": 4.8,
-  "stats_am": "2026-12-22T07:06:14.646748+01:00"
+  "stats_am": "2026-12-22T07:57:06.746254+01:00"
  },
  {
   "slot": "2026-11-24 08:00",
@@ -2719,7 +2716,7 @@
    "yt_likes": 0
   },
   "punkte": 2.6,
-  "stats_am": "2026-12-22T07:06:14.646752+01:00"
+  "stats_am": "2026-12-22T07:57:06.746258+01:00"
  },
  {
   "slot": "2026-11-24 12:00",
@@ -2749,7 +2746,7 @@
    "yt_likes": 1
   },
   "punkte": 2.1,
-  "stats_am": "2026-12-22T07:06:14.646757+01:00"
+  "stats_am": "2026-12-22T07:57:06.746263+01:00"
  },
  {
   "slot": "2026-11-24 18:00",
@@ -2779,7 +2776,7 @@
    "yt_likes": 1
   },
   "punkte": 2.5,
-  "stats_am": "2026-12-22T07:06:14.646761+01:00"
+  "stats_am": "2026-12-22T07:57:06.746267+01:00"
  },
  {
   "slot": "2026-11-25 08:00",
@@ -2809,7 +2806,7 @@
    "yt_likes": 5
   },
   "punkte": 52.5,
-  "stats_am": "2026-12-22T07:06:14.646765+01:00"
+  "stats_am": "2026-12-22T07:57:06.746271+01:00"
  },
  {
   "slot": "2026-11-25 12:00",
@@ -2839,7 +2836,7 @@
    "yt_likes": 9
   },
   "punkte": 54.6,
-  "stats_am": "2026-12-22T07:06:14.646769+01:00"
+  "stats_am": "2026-12-22T07:57:06.746274+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -2869,7 +2866,7 @@
    "yt_likes": 13
   },
   "punkte": 44.2,
-  "stats_am": "2026-12-22T07:06:14.646773+01:00"
+  "stats_am": "2026-12-22T07:57:06.746277+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -2899,7 +2896,7 @@
    "yt_likes": 0
   },
   "punkte": 0.4,
-  "stats_am": "2026-12-22T07:06:14.646776+01:00"
+  "stats_am": "2026-12-22T07:57:06.746281+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -2929,7 +2926,7 @@
    "yt_likes": 20
   },
   "punkte": 91.3,
-  "stats_am": "2026-12-22T07:06:14.646779+01:00"
+  "stats_am": "2026-12-22T07:57:06.746284+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2959,7 +2956,7 @@
    "yt_likes": 1
   },
   "punkte": 7.1,
-  "stats_am": "2026-12-22T07:06:14.646782+01:00"
+  "stats_am": "2026-12-22T07:57:06.746287+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -2989,7 +2986,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-22T07:06:14.646785+01:00"
+  "stats_am": "2026-12-22T07:57:06.746290+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -3019,7 +3016,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-22T07:06:14.646788+01:00"
+  "stats_am": "2026-12-22T07:57:06.746293+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3049,7 +3046,7 @@
    "yt_likes": 1
   },
   "punkte": 47.3,
-  "stats_am": "2026-12-22T07:06:14.646791+01:00"
+  "stats_am": "2026-12-22T07:57:06.746296+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3079,7 +3076,7 @@
    "yt_likes": 10
   },
   "punkte": 57.3,
-  "stats_am": "2026-12-22T07:06:14.646794+01:00"
+  "stats_am": "2026-12-22T07:57:06.746299+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3109,7 +3106,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-22T07:06:14.646798+01:00"
+  "stats_am": "2026-12-22T07:57:06.746302+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3139,7 +3136,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-22T07:06:14.646801+01:00"
+  "stats_am": "2026-12-22T07:57:06.746305+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3169,7 +3166,7 @@
    "yt_likes": 8
   },
   "punkte": 40.0,
-  "stats_am": "2026-12-22T07:06:14.646805+01:00"
+  "stats_am": "2026-12-22T07:57:06.746309+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3199,7 +3196,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-22T07:06:14.646809+01:00"
+  "stats_am": "2026-12-22T07:57:06.746312+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3229,7 +3226,7 @@
    "yt_likes": 3
   },
   "punkte": 20.3,
-  "stats_am": "2026-12-22T07:06:14.646812+01:00"
+  "stats_am": "2026-12-22T07:57:06.746315+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -4854,6 +4851,31 @@
   "ig_link": null,
   "run_id": "50836202759",
   "dauer": 55.1,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-22 08:00",
+  "gepostet": "2026-12-22T07:57:05.820814+01:00",
+  "titel": "Der Jäger war ein Bomber",
+  "thema": "General Dynamics F-111",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 180,
+  "fan": null,
+  "frage": "Welches Flugzeug soll als Nächstes kommen?",
+  "catch": 8,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 4.7,
+  "modus": "fakt",
+  "text": "Der Jäger war ein Bomber! Die General Dynamics F-111 Aardvark flog im Kalten Krieg für die USA. Der Name kommt vom afrikanischen Erdferkel. Aber das ist noch nicht mal das Verrückteste. Die Flügel schwenkten von 16 bis 72 Grad. Das ermöglichte extremes Gleiten nahe am Boden. Eine Besonderheit war der Treibstoff-Ablass. Aus den Düsen strömte Kerosin. Und entzündete sich sofort durch den Nachbrenner. Das Flugzeug zog eine riesige Flamme hinter sich her. Dieser Effekt hieß Dump and Burn. Zwei Piloten saßen dort nebeneinander. Der Jäger war ein Bomber – wirklich?",
+  "stunde": "08",
+  "ig": null,
+  "yt": "FaHkRvb6VTI",
+  "ig_link": null,
+  "run_id": "50986995106",
+  "dauer": 47.9,
   "stats": {}
  }
 ]
