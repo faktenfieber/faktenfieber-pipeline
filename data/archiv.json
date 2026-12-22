@@ -2588,11 +2588,8 @@
   "ig_link": null,
   "run_id": "45033206091",
   "dauer": 54.7,
-  "stats": {
-   "yt_aufrufe": 914,
-   "yt_likes": 2
-  },
-  "punkte": 47.7,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-22T17:41:13.612507+01:00"
  },
  {
@@ -4898,6 +4895,31 @@
   "ig_link": null,
   "run_id": "51011302782",
   "dauer": 75.2,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-22 18:00",
+  "gepostet": "2026-12-22T17:57:24.023847+01:00",
+  "titel": "12 Millionen Platten, bevor er sang",
+  "thema": "Dean Martin",
+  "hook_stil": "Schock-Fakt",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 182,
+  "fan": null,
+  "frage": "Welcher Dean‑Martin‑Song ist dein Lieblingshit und warum?",
+  "catch": 8,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 4.6,
+  "modus": "fakt",
+  "text": "Dean Martin verkaufte über 12 Millionen Platten in den USA, jedoch erst nach Beginn seiner Musikkarriere. 1946 gründete er mit Jerry Lewis das Comedy‑Duo. Gemeinsam eroberten sie Nachtclubs und das Radio. 1956 trennten sie sich; Martin startete solo in Las Vegas. Dort spielte er bis 1991 fast jede Nacht – ein Dauerbrenner. 1965 startete seine TV‑Show und machte ihn zum 'King of Cool'. Er verkaufte über 50 Millionen Platten, z. B. 'Memories Are Made of This'. Mit 178 cm war er durchschnittlich groß, doch seine Präsenz riesig. Am 25. Dezember 1995 starb er in Beverly Hills, sein Ruhm bleibt. Vor seiner Musikkarriere boxte er als 'Kid Crochet' und verlor 11 von 12 Matches. Sein Weg vom Stahlwerk zum Hollywood‑König zeigt Kraft und Humor. Und das war erst der Anfang seiner 12‑Millionen‑Platten‑Story.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "g0ya0jm1xws",
+  "ig_link": null,
+  "run_id": "51053974345",
+  "dauer": 66.4,
   "stats": {}
  }
 ]
