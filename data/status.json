@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-21T17:57:22.016547+01:00"
+  },
+  "2026-12-22 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "50986995106",
+   "message_id": 972,
+   "titel": "Der Jäger war ein Bomber",
+   "thema": "General Dynamics F-111",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-22T07:17:18.958190+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIDy2sqFe5ny8yUY6AgxaA92yRss-BRAAIRKQAC7uRYUSAIuDtbEM6nPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
