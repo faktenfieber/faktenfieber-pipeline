@@ -2669,11 +2669,8 @@
   "ig_link": null,
   "run_id": "45194989563",
   "dauer": 63.5,
-  "stats": {
-   "yt_aufrufe": 56,
-   "yt_likes": 2
-  },
-  "punkte": 4.8,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-23T17:41:09.624598+01:00"
  },
  {
@@ -4964,6 +4961,31 @@
   "ig_link": null,
   "run_id": "51287202536",
   "dauer": 63.2,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-23 18:00",
+  "gepostet": "2026-12-23T17:57:27.574996+01:00",
+  "titel": "Der Arzt, der den Star tötete",
+  "thema": "Michael Jackson",
+  "hook_stil": "Stell dir vor",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 185,
+  "fan": null,
+  "frage": "Was war dein Lieblingssong von Michael Jackson?",
+  "catch": 9,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 5.6,
+  "modus": "fakt",
+  "text": "Er starb an einer Dosis, die ein Arzt gab. Michael Jackson, 1958 in Indiana geboren, war der achte von zehn Kindern. Als siebenjähriger führte er die Jackson 5 zum ersten US‑Chart‑Hit. 1971 startete er Solo, blieb aber Teil der Familie. 1982 kam Thriller, das meistverkaufte Album aller Zeiten. Das 13‑minütige Video mit John Landis veränderte die Musikwelt. Der Moonwalk, 1983 gezeigt, veränderte die Pop‑Kultur nachhaltig. Sein Einfluss reichte global, von R&B bis Rock. 2009 starb er an einer Überdosis Propofol, Arzt Murray wurde verurteilt. Doch bevor der Tod kam, hatte er die Welt bereits erobert:",
+  "stunde": "18",
+  "ig": null,
+  "yt": "NG4uCEntBPY",
+  "ig_link": null,
+  "run_id": "51356665941",
+  "dauer": 52.7,
   "stats": {}
  }
 ]
