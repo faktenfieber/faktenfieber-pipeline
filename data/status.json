@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-23T17:57:27.573672+01:00"
+  },
+  "2026-12-24 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51428348091",
+   "message_id": 993,
+   "titel": "70 % sterben an unbehandelter Cholera",
+   "thema": "Cholera",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-23T21:18:52.106615+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID4GssLKtJY5fBd3txEDRqmDqVGxbLAAIaIQACmpVpUe4wznT-6nN4PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
