@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-23T11:57:21.021628+01:00"
+  },
+  "2026-12-23 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51356665941",
+   "message_id": 990,
+   "titel": "Der Arzt, der den Star tötete",
+   "thema": "Michael Jackson",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-23T15:40:59.611062+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID3Wsr3Xo-LYwZ_Paa-uvHC3SDz7j_AAIzIgACmpVhUcxLXBaI4rA3PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
