@@ -2615,11 +2615,8 @@
   "ig_link": null,
   "run_id": "45112288976",
   "dauer": 69.8,
-  "stats": {
-   "yt_aufrufe": 19,
-   "yt_likes": 0
-  },
-  "punkte": 0.9,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-23T07:06:11.704096+01:00"
  },
  {
@@ -2650,7 +2647,7 @@
    "yt_likes": 3
   },
   "punkte": 7.0,
-  "stats_am": "2026-12-23T07:06:11.704114+01:00"
+  "stats_am": "2026-12-23T07:57:10.119778+01:00"
  },
  {
   "slot": "2026-11-23 18:00",
@@ -2680,7 +2677,7 @@
    "yt_likes": 2
   },
   "punkte": 4.8,
-  "stats_am": "2026-12-23T07:06:11.704118+01:00"
+  "stats_am": "2026-12-23T07:57:10.119799+01:00"
  },
  {
   "slot": "2026-11-24 08:00",
@@ -2710,7 +2707,7 @@
    "yt_likes": 0
   },
   "punkte": 2.6,
-  "stats_am": "2026-12-23T07:06:11.704120+01:00"
+  "stats_am": "2026-12-23T07:57:10.119804+01:00"
  },
  {
   "slot": "2026-11-24 12:00",
@@ -2740,7 +2737,7 @@
    "yt_likes": 1
   },
   "punkte": 2.1,
-  "stats_am": "2026-12-23T07:06:11.704123+01:00"
+  "stats_am": "2026-12-23T07:57:10.119808+01:00"
  },
  {
   "slot": "2026-11-24 18:00",
@@ -2770,7 +2767,7 @@
    "yt_likes": 1
   },
   "punkte": 2.5,
-  "stats_am": "2026-12-23T07:06:11.704125+01:00"
+  "stats_am": "2026-12-23T07:57:10.119812+01:00"
  },
  {
   "slot": "2026-11-25 08:00",
@@ -2800,7 +2797,7 @@
    "yt_likes": 5
   },
   "punkte": 52.5,
-  "stats_am": "2026-12-23T07:06:11.704128+01:00"
+  "stats_am": "2026-12-23T07:57:10.119816+01:00"
  },
  {
   "slot": "2026-11-25 12:00",
@@ -2830,7 +2827,7 @@
    "yt_likes": 9
   },
   "punkte": 54.6,
-  "stats_am": "2026-12-23T07:06:11.704133+01:00"
+  "stats_am": "2026-12-23T07:57:10.119822+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -2860,7 +2857,7 @@
    "yt_likes": 13
   },
   "punkte": 44.2,
-  "stats_am": "2026-12-23T07:06:11.704136+01:00"
+  "stats_am": "2026-12-23T07:57:10.119826+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -2890,7 +2887,7 @@
    "yt_likes": 0
   },
   "punkte": 0.4,
-  "stats_am": "2026-12-23T07:06:11.704138+01:00"
+  "stats_am": "2026-12-23T07:57:10.119830+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -2920,7 +2917,7 @@
    "yt_likes": 20
   },
   "punkte": 91.5,
-  "stats_am": "2026-12-23T07:06:11.704140+01:00"
+  "stats_am": "2026-12-23T07:57:10.119833+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2950,7 +2947,7 @@
    "yt_likes": 1
   },
   "punkte": 7.2,
-  "stats_am": "2026-12-23T07:06:11.704143+01:00"
+  "stats_am": "2026-12-23T07:57:10.119837+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -2980,7 +2977,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-23T07:06:11.704146+01:00"
+  "stats_am": "2026-12-23T07:57:10.119840+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -3010,7 +3007,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-23T07:06:11.704148+01:00"
+  "stats_am": "2026-12-23T07:57:10.119843+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3040,7 +3037,7 @@
    "yt_likes": 1
   },
   "punkte": 47.3,
-  "stats_am": "2026-12-23T07:06:11.704150+01:00"
+  "stats_am": "2026-12-23T07:57:10.119847+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3070,7 +3067,7 @@
    "yt_likes": 10
   },
   "punkte": 57.4,
-  "stats_am": "2026-12-23T07:06:11.704153+01:00"
+  "stats_am": "2026-12-23T07:57:10.119850+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3100,7 +3097,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-23T07:06:11.704156+01:00"
+  "stats_am": "2026-12-23T07:57:10.119853+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3130,7 +3127,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-23T07:06:11.704158+01:00"
+  "stats_am": "2026-12-23T07:57:10.119856+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3160,7 +3157,7 @@
    "yt_likes": 8
   },
   "punkte": 40.0,
-  "stats_am": "2026-12-23T07:06:11.704161+01:00"
+  "stats_am": "2026-12-23T07:57:10.119860+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3190,7 +3187,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-23T07:06:11.704163+01:00"
+  "stats_am": "2026-12-23T07:57:10.119863+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3220,7 +3217,7 @@
    "yt_likes": 3
   },
   "punkte": 20.3,
-  "stats_am": "2026-12-23T07:06:11.704165+01:00"
+  "stats_am": "2026-12-23T07:57:10.119866+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -4920,6 +4917,31 @@
   "ig_link": null,
   "run_id": "51053974345",
   "dauer": 66.4,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-23 08:00",
+  "gepostet": "2026-12-23T07:57:09.010985+01:00",
+  "titel": "CIA‑Kunstwerk mit unknackbarem Code",
+  "thema": "Kryptos",
+  "hook_stil": "Frage",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 183,
+  "fan": null,
+  "frage": "Welches ungelöste Rätsel würdest du gern knacken?",
+  "catch": 9,
+  "faden": 7,
+  "serie": null,
+  "schwierigkeit": 6.7,
+  "modus": "fakt",
+  "text": "Geheime Botschaft steckt in einer Skulptur am CIA‑Campus! Kryptos ist eine Skulptur von James Sanborn mit Geheimtexten. Sie steht auf dem Gelände der CIA in Langley, Virginia. Kryptos ist nicht das einzige „Kryptos“. Es gibt ein Album von Andreas Vollenweider. Eine indische Heavy‑Metal‑Band heißt ebenfalls Kryptos. Die Inschriften sind in Teile geteilt, drei sind entschlüsselt. Der vierte Teil bleibt für Kryptografen ein Rätsel. Kryptos ist eines der berühmtesten ungelösten Kryptogramme. Erklär das Kunstwerk in einem Satz deinem Freund. Diese verschlüsselte Skulptur lässt uns immer rätseln.",
+  "stunde": "08",
+  "ig": null,
+  "yt": "Qf7-h6DXYk8",
+  "ig_link": null,
+  "run_id": "51163449049",
+  "dauer": 46.2,
   "stats": {}
  }
 ]
