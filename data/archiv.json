@@ -2642,11 +2642,8 @@
   "ig_link": null,
   "run_id": "45139208475",
   "dauer": 69.6,
-  "stats": {
-   "yt_aufrufe": 79,
-   "yt_likes": 3
-  },
-  "punkte": 7.0,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-23T11:41:30.948511+01:00"
  },
  {
@@ -4942,6 +4939,31 @@
   "ig_link": null,
   "run_id": "51163449049",
   "dauer": 46.2,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-23 12:00",
+  "gepostet": "2026-12-23T11:57:21.022485+01:00",
+  "titel": "Die schockierende Lüge hinter Charité",
+  "thema": "Charité (Fernsehserie)",
+  "hook_stil": "Mythos-Check",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 184,
+  "fan": null,
+  "frage": "Welches historische Setting würdest du lieber sehen?",
+  "catch": 9,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 4.9,
+  "modus": "fakt",
+  "text": "Ein Serien‑Mythos: Charité zeigt nur Fakten – das stimmt nicht. Doch die Serie mixt Fakten mit fiktiven Figuren, wie der armen Arzttochter Ida Lenze. Staffel 1 spielt Ende des 19. Jahrhunderts. Robert Koch und Paul Ehrlich fanden neue Heilungen. Die Premiere lief am 21. März 2017 im Ersten. Im zweiten Teil geht es in die Nazi‑Zeit. Chirurg Ferdinand Sauerbruch operiert im Krieg. Staffel 3 spielt 1961, kurz vor dem Mauerbau. Manche glauben, dass Ost‑ und West‑Mediziner sich widersprachen. 2024 geht es dann in die Zukunft: 2049, extreme Hitze, Mikrobiom‑Forschung. Jede Staffel hat etwa 45 Minuten Laufzeit, laut Wikidata‑Eintrag. Netflix strömte die Serie ab 2018. Sie ist in vielen Ländern zu sehen. Deshalb bleibt die Serie ein Mix aus Geschichte und Fiktion.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "oKhcT_-Vqqo",
+  "ig_link": null,
+  "run_id": "51287202536",
+  "dauer": 63.2,
   "stats": {}
  }
 ]
