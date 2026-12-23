@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-23T07:57:09.009662+01:00"
+  },
+  "2026-12-23 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51287202536",
+   "message_id": 986,
+   "titel": "Die schockierende Lüge hinter Charité",
+   "thema": "Charité (Fernsehserie)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-23T09:36:52.954765+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID2WsriCQmou6S3_PrAjRMvnWxGgABhQACjyEAApqVYVG3oEFUfQmGST0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
