@@ -2696,11 +2696,8 @@
   "ig_link": null,
   "run_id": "45326899718",
   "dauer": 45.4,
-  "stats": {
-   "yt_aufrufe": 52,
-   "yt_likes": 0
-  },
-  "punkte": 2.6,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-24T07:06:13.683797+01:00"
  },
  {
@@ -2731,7 +2728,7 @@
    "yt_likes": 1
   },
   "punkte": 2.1,
-  "stats_am": "2026-12-24T07:06:13.683820+01:00"
+  "stats_am": "2026-12-24T07:57:31.786996+01:00"
  },
  {
   "slot": "2026-11-24 18:00",
@@ -2761,7 +2758,7 @@
    "yt_likes": 1
   },
   "punkte": 2.5,
-  "stats_am": "2026-12-24T07:06:13.683825+01:00"
+  "stats_am": "2026-12-24T07:57:31.787007+01:00"
  },
  {
   "slot": "2026-11-25 08:00",
@@ -2791,7 +2788,7 @@
    "yt_likes": 5
   },
   "punkte": 52.5,
-  "stats_am": "2026-12-24T07:06:13.683829+01:00"
+  "stats_am": "2026-12-24T07:57:31.787012+01:00"
  },
  {
   "slot": "2026-11-25 12:00",
@@ -2821,7 +2818,7 @@
    "yt_likes": 9
   },
   "punkte": 54.6,
-  "stats_am": "2026-12-24T07:06:13.683834+01:00"
+  "stats_am": "2026-12-24T07:57:31.787016+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -2851,7 +2848,7 @@
    "yt_likes": 13
   },
   "punkte": 44.2,
-  "stats_am": "2026-12-24T07:06:13.683837+01:00"
+  "stats_am": "2026-12-24T07:57:31.787019+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -2881,7 +2878,7 @@
    "yt_likes": 0
   },
   "punkte": 0.4,
-  "stats_am": "2026-12-24T07:06:13.683840+01:00"
+  "stats_am": "2026-12-24T07:57:31.787021+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -2911,7 +2908,7 @@
    "yt_likes": 20
   },
   "punkte": 91.7,
-  "stats_am": "2026-12-24T07:06:13.683847+01:00"
+  "stats_am": "2026-12-24T07:57:31.787026+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2941,7 +2938,7 @@
    "yt_likes": 1
   },
   "punkte": 7.2,
-  "stats_am": "2026-12-24T07:06:13.683851+01:00"
+  "stats_am": "2026-12-24T07:57:31.787029+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -2971,7 +2968,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-24T07:06:13.683855+01:00"
+  "stats_am": "2026-12-24T07:57:31.787032+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -3001,7 +2998,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-24T07:06:13.683857+01:00"
+  "stats_am": "2026-12-24T07:57:31.787035+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3031,7 +3028,7 @@
    "yt_likes": 1
   },
   "punkte": 47.3,
-  "stats_am": "2026-12-24T07:06:13.683860+01:00"
+  "stats_am": "2026-12-24T07:57:31.787038+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3061,7 +3058,7 @@
    "yt_likes": 10
   },
   "punkte": 57.4,
-  "stats_am": "2026-12-24T07:06:13.683864+01:00"
+  "stats_am": "2026-12-24T07:57:31.787040+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3091,7 +3088,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-24T07:06:13.683867+01:00"
+  "stats_am": "2026-12-24T07:57:31.787043+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3121,7 +3118,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-24T07:06:13.683870+01:00"
+  "stats_am": "2026-12-24T07:57:31.787046+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3151,7 +3148,7 @@
    "yt_likes": 8
   },
   "punkte": 40.1,
-  "stats_am": "2026-12-24T07:06:13.683873+01:00"
+  "stats_am": "2026-12-24T07:57:31.787048+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3181,7 +3178,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-24T07:06:13.683876+01:00"
+  "stats_am": "2026-12-24T07:57:31.787051+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3211,7 +3208,7 @@
    "yt_likes": 3
   },
   "punkte": 20.3,
-  "stats_am": "2026-12-24T07:06:13.683879+01:00"
+  "stats_am": "2026-12-24T07:57:31.787054+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -4986,6 +4983,31 @@
   "ig_link": null,
   "run_id": "51356665941",
   "dauer": 52.7,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-24 08:00",
+  "gepostet": "2026-12-24T07:57:30.305150+01:00",
+  "titel": "70 % sterben an unbehandelter Cholera",
+  "thema": "Cholera",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 186,
+  "fan": null,
+  "frage": "Welches historische Gesundheitsrätsel würdest du als Nächstes hören?",
+  "catch": 9,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 4.4,
+  "modus": "fakt",
+  "text": "Bis zu 70 % sterben, wenn Cholera unbehandelt bleibt. Ein Bakterium macht das Wasser giftig. Das Gift löst starken Durchfall aus. Der Stuhl sieht aus wie Reiswasser. Ein Schluck schmutziges Wasser kann töten. Im 19. Jahrhundert starben 8600 in Hamburg. John Snow fand 1854 die Ursache. Heute erkranken 3 bis 5 Millionen Menschen. Ohne Flüssigkeit stirbt der Körper ab. Ein Zucker-Salz-Trank rettet das Leben. Im Jemen gab es 1,7 Millionen Fälle. Und genau das passiert, wenn das Wasser nicht sauber ist.",
+  "stunde": "08",
+  "ig": null,
+  "yt": "8KMEEzFZ1-E",
+  "ig_link": null,
+  "run_id": "51428348091",
+  "dauer": 47.0,
   "stats": {}
  }
 ]
