@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-24T11:57:35.726142+01:00"
+  },
+  "2026-12-24 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51580201192",
+   "message_id": 1001,
+   "titel": "Carmel hatte nie Hausnummern",
+   "thema": "Carmel-by-the-Sea",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-24T13:03:03.416412+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID6GstCfb7HRj075nfmowhVHKuBJVfAALVHQACNBlpUYXwMcKPrhcnPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
