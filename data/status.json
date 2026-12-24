@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-24T07:57:30.303821+01:00"
+  },
+  "2026-12-24 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51546063349",
+   "message_id": 998,
+   "titel": "Geheime Armee im Keller Italiens",
+   "thema": "Gladio",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-24T09:35:15.322318+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID5Wss2UKZ-l0B7_Ij652yz5uiIJfAAAJrHQACNBlpUdbJichImPmZPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
