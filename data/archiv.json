@@ -2750,11 +2750,8 @@
   "ig_link": null,
   "run_id": "45414904321",
   "dauer": 57.3,
-  "stats": {
-   "yt_aufrufe": 30,
-   "yt_likes": 1
-  },
-  "punkte": 2.5,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-24T17:41:04.519271+01:00"
  },
  {
@@ -5030,6 +5027,31 @@
   "ig_link": null,
   "run_id": "51546063349",
   "dauer": 47.3,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-24 18:00",
+  "gepostet": "2026-12-24T17:57:03.951823+01:00",
+  "titel": "Carmel hatte nie Hausnummern",
+  "thema": "Carmel-by-the-Sea",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 188,
+  "fan": null,
+  "frage": "Welches kuriose Stadt-Detail würdest du gern wissen?",
+  "catch": 9,
+  "faden": 7,
+  "serie": null,
+  "schwierigkeit": 6.8,
+  "modus": "fakt",
+  "text": "Bis 2024 hatte Carmel keine Hausnummer – kaum zu glauben. Statt Nummern wurden Hausnamen oder Flurstücksnummern (Grundstücksnummern) benutzt. Die Stadt liegt an Kaliforniens Küste, 190 km südlich von San Francisco. 2020 lebten dort nur 3 220 Menschen, wie ein Dorf. Grund: Grundstücke sind sehr teuer wegen guten Wetters und hohem Wohlstand. 1770 wurde die Mission San Carlos Borromeo de Carmelo gegründet und hat den ursprünglichen Glockenturm. Nach dem Erdbeben 1906 zogen viele Künstler nach Carmel und starteten die Kunstszene. Heute zieht das Festival von Bruno Weil Besucher aus aller Welt an. Und erst 2024 bekam jede Tür endlich ihre Nummer.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "DOK6irfmTi8",
+  "ig_link": null,
+  "run_id": "51580201192",
+  "dauer": 53.8,
   "stats": {}
  }
 ]
