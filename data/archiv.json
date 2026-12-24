@@ -2723,11 +2723,8 @@
   "ig_link": null,
   "run_id": "45356755079",
   "dauer": 53.9,
-  "stats": {
-   "yt_aufrufe": 22,
-   "yt_likes": 1
-  },
-  "punkte": 2.1,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-24T11:41:05.498105+01:00"
  },
  {
@@ -5008,6 +5005,31 @@
   "ig_link": null,
   "run_id": "51428348091",
   "dauer": 47.0,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-24 12:00",
+  "gepostet": "2026-12-24T11:57:35.727117+01:00",
+  "titel": "Geheime Armee im Keller Italiens",
+  "thema": "Gladio",
+  "hook_stil": "Stell dir vor",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 187,
+  "fan": null,
+  "frage": "Welches geheime Projekt aus dem Kalten Krieg fasziniert dich am meisten?",
+  "catch": 8,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 6.7,
+  "modus": "fakt",
+  "text": "Italien versteckte 139 Waffenlager im Wald. 1956 gründeten CIA und SIFAR die Gruppe Gladio. Sie sollten bei einem Angriff kämpfen. Doch 1958 sollten sie Aufstände stoppen. Der Hauptort lag auf Sardinien. Dort trainierten rund 600 Agenten. Jeder sollte 12 bis 15 Helfer finden. Das machte bis zu 15.000 Leute. 1990 wurde Gladio illegal und aufgelöst. Terroranschläge wurden nie bewiesen. Doch die Lager hatten schwere Waffen. Gladio war seit 1964 Teil der NATO. Deshalb blieb das Geheimnis lange verborgen.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "IHTKUcOSqqE",
+  "ig_link": null,
+  "run_id": "51546063349",
+  "dauer": 47.3,
   "stats": {}
  }
 ]
