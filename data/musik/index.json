@@ -1,11 +1,4 @@
 {
- "a2368cad36e7414fa3a9a0497b1636.mp3": {
-  "nachweis": "„Softe“ von Torley on Piano – CC BY-SA 3.0 – https://www.jamendo.com/track/151094",
-  "stimmung": "sanft",
-  "tags": "instrumental, neutral, piano, speed_medium",
-  "ohne_stimme": true,
-  "ruhig_geprueft": true
- },
  "9a4890f6170744b783a27331a09b9f.mp3": {
   "nachweis": "„Parler à l'Invisible (Ambient Piano Requiem)“ von Adele Vivari – CC BY-SA 3.0 – https://www.jamendo.com/track/2325550",
   "stimmung": "sanft",
@@ -171,6 +164,13 @@
   "nachweis": "„Silence“ von LW§LH – CC BY-SA 3.0 – https://www.jamendo.com/track/1243383",
   "stimmung": "sanft",
   "tags": "instrumental, piano, sad, sentimental, soft, speed_medium",
+  "ohne_stimme": true,
+  "ruhig_geprueft": true
+ },
+ "2c4c8ea532ad4f98bcb47a97b79ae5.mp3": {
+  "nachweis": "„ambient rezonator“ von YA-ZZEE – CC BY-SA 3.0 – https://www.jamendo.com/track/298871",
+  "stimmung": "mystisch",
+  "tags": "dreamy, instrumental, speed_medium",
   "ohne_stimme": true,
   "ruhig_geprueft": true
  }

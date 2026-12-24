@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-24T17:57:03.950734+01:00"
+  },
+  "2026-12-25 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51660375562",
+   "message_id": 1004,
+   "titel": "Warum Neandertaler anders aussahen",
+   "thema": "Neandertaler",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-24T21:24:38.464548+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID62stf4VHdG-sEZqJwzmqiWtIHTbkAAIpHwACNBlpUchbytaFLAnTPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
