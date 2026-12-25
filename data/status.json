@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-25T17:57:21.409199+01:00"
+  },
+  "2026-12-26 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51842095398",
+   "message_id": 1015,
+   "titel": "480 Millionen Dollar – 20‑mal Budget",
+   "thema": "Kevin – Allein zu Haus",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-25T21:21:18.026185+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID9msu0D3C7RQYJjd5k8SUg-TgdpzcAAK4HgACNBl5URQJ4-RRbTeJPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
