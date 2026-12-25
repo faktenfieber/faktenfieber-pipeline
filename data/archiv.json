@@ -2831,11 +2831,8 @@
   "ig_link": null,
   "run_id": "45634848738",
   "dauer": 72.4,
-  "stats": {
-   "yt_aufrufe": 624,
-   "yt_likes": 13
-  },
-  "punkte": 44.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-25T17:41:06.843910+01:00"
  },
  {
@@ -5096,6 +5093,31 @@
   "ig_link": null,
   "run_id": "51755630854",
   "dauer": 46.8,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-25 18:00",
+  "gepostet": "2026-12-25T17:57:21.410315+01:00",
+  "titel": "Walküre 1941 – der geheime Aufstandsplan",
+  "thema": "Unternehmen Walküre",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "serie",
+  "folge": 191,
+  "fan": null,
+  "frage": "Was glaubst du, hätte der Plan bei Hitlers Tod geklappt?",
+  "catch": 9,
+  "faden": 4,
+  "serie": "Fail-Freitag",
+  "schwierigkeit": 6.4,
+  "modus": "fakt",
+  "text": "Walküre war ein Plan der Wehrmacht. Er entstand 1941. Er sollte Aufstände stoppen. Stauffenberg und Tresckow änderten den Plan 1943. Sie wollten die SS entwaffnen und die Partei schwächen. Stauffenberg glaubte, Hitler sei tot. Er rief Olbricht, damit Olbricht den Befehl gab. Sie wollten die Regionen übernehmen. Die SS sollte in die reguläre Armee eingegliedert werden. Die SS verlor ihre Parteizugehörigkeit. Truppen besetzten wichtige Stützpunkte in Berlin. Nur der Chef durfte starten. Hitler lebte noch. Deshalb scheiterte der Plan. Die Bombe explodierte, aber der Befehl kam nicht. Der Aufstand fiel aus.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "dGp5rjOvJy8",
+  "ig_link": null,
+  "run_id": "51800012321",
+  "dauer": 50.8,
   "stats": {}
  }
 ]
