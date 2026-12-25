@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-25T07:56:57.358778+01:00"
+  },
+  "2026-12-25 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51755630854",
+   "message_id": 1008,
+   "titel": "Fast 40.000 Soldaten stürzten nieder",
+   "thema": "Operation Market Garden",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-25T09:35:25.684094+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID72suKszHjiX4t4bx699ILuYu7rQwAAL1HwACNBlxUTK_qzVyxCodPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
