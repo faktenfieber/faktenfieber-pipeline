@@ -2782,7 +2782,7 @@
    "yt_likes": 5
   },
   "punkte": 52.5,
-  "stats_am": "2026-12-25T07:06:05.248540+01:00"
+  "stats_am": "2026-12-25T07:56:58.560306+01:00"
  },
  {
   "slot": "2026-11-25 12:00",
@@ -2812,7 +2812,7 @@
    "yt_likes": 9
   },
   "punkte": 54.6,
-  "stats_am": "2026-12-25T07:06:05.248552+01:00"
+  "stats_am": "2026-12-25T07:56:58.560328+01:00"
  },
  {
   "slot": "2026-11-25 18:00",
@@ -2842,7 +2842,7 @@
    "yt_likes": 13
   },
   "punkte": 44.2,
-  "stats_am": "2026-12-25T07:06:05.248557+01:00"
+  "stats_am": "2026-12-25T07:56:58.560331+01:00"
  },
  {
   "slot": "2026-11-26 08:00",
@@ -2872,7 +2872,7 @@
    "yt_likes": 0
   },
   "punkte": 0.4,
-  "stats_am": "2026-12-25T07:06:05.248560+01:00"
+  "stats_am": "2026-12-25T07:56:58.560335+01:00"
  },
  {
   "slot": "2026-11-26 12:00",
@@ -2902,7 +2902,7 @@
    "yt_likes": 21
   },
   "punkte": 92.8,
-  "stats_am": "2026-12-25T07:06:05.248564+01:00"
+  "stats_am": "2026-12-25T07:56:58.560340+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2932,7 +2932,7 @@
    "yt_likes": 1
   },
   "punkte": 7.2,
-  "stats_am": "2026-12-25T07:06:05.248567+01:00"
+  "stats_am": "2026-12-25T07:56:58.560343+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -2962,7 +2962,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-25T07:06:05.248570+01:00"
+  "stats_am": "2026-12-25T07:56:58.560346+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -2992,7 +2992,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-25T07:06:05.248574+01:00"
+  "stats_am": "2026-12-25T07:56:58.560350+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3022,7 +3022,7 @@
    "yt_likes": 1
   },
   "punkte": 47.3,
-  "stats_am": "2026-12-25T07:06:05.248578+01:00"
+  "stats_am": "2026-12-25T07:56:58.560353+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3052,7 +3052,7 @@
    "yt_likes": 10
   },
   "punkte": 57.4,
-  "stats_am": "2026-12-25T07:06:05.248581+01:00"
+  "stats_am": "2026-12-25T07:56:58.560356+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3082,7 +3082,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-25T07:06:05.248584+01:00"
+  "stats_am": "2026-12-25T07:56:58.560358+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3112,7 +3112,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-25T07:06:05.248587+01:00"
+  "stats_am": "2026-12-25T07:56:58.560361+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3142,7 +3142,7 @@
    "yt_likes": 8
   },
   "punkte": 40.3,
-  "stats_am": "2026-12-25T07:06:05.248590+01:00"
+  "stats_am": "2026-12-25T07:56:58.560364+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3172,7 +3172,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-25T07:06:05.248592+01:00"
+  "stats_am": "2026-12-25T07:56:58.560367+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3202,7 +3202,7 @@
    "yt_likes": 3
   },
   "punkte": 20.3,
-  "stats_am": "2026-12-25T07:06:05.248595+01:00"
+  "stats_am": "2026-12-25T07:56:58.560369+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -5052,6 +5052,31 @@
   "ig_link": null,
   "run_id": "51580201192",
   "dauer": 53.8,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-25 08:00",
+  "gepostet": "2026-12-25T07:56:57.359622+01:00",
+  "titel": "Warum Neandertaler anders aussahen",
+  "thema": "Neandertaler",
+  "hook_stil": "Stell dir vor",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 189,
+  "fan": null,
+  "frage": "Welches urzeitliche Geheimnis würdest du gern weiter erforschen?",
+  "catch": 8,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 6.4,
+  "modus": "fakt",
+  "text": "Neandertaler hatten breitere Brust und kurze Arme – warum? Sie waren enge Verwandte des modernen Menschen. Sie lebten vor etwa 40 000 Jahren in Europa und Westasien bis zum Altai. Ihr Schädel wies einen dicken Brauenbogen und ein großes Hinterhauptloch auf. Durch DNA‑Sequenzierung wurde bestätigt, dass sie mit uns verwandt sind. Männliche Neandertaler wurden etwa 165 cm groß – fast wie heutige Teenager. Sie stellten Steinwerkzeuge der Mousterien‑Kultur her und konnten auch Feuer nutzen. Ihre Ernährung war flexibel: große Tiere, häufig Pflanzen und Pilze je nach Saison. Bestattungen zeigen, dass sie ihre Toten auch in Höhlen legten. Jetzt weißt du, warum ihre Körper wirklich so ungewöhnlich gebaut waren.",
+  "stunde": "08",
+  "ig": null,
+  "yt": "h2tGsP2-Rxo",
+  "ig_link": null,
+  "run_id": "51660375562",
+  "dauer": 56.2,
   "stats": {}
  }
 ]
