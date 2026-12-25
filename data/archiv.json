@@ -5075,5 +5075,30 @@
   "run_id": "51660375562",
   "dauer": 56.2,
   "stats": {}
+ },
+ {
+  "slot": "2026-12-25 12:00",
+  "gepostet": "2026-12-25T11:56:58.393572+01:00",
+  "titel": "Fast 40.000 Soldaten stürzten nieder",
+  "thema": "Operation Market Garden",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "serie",
+  "folge": 190,
+  "fan": null,
+  "frage": "Welches gescheiterte Militärprojekt würdest du gerne genauer erklärt bekommen?",
+  "catch": 9,
+  "faden": 4,
+  "serie": "Fail-Freitag",
+  "schwierigkeit": 5.0,
+  "modus": "fakt",
+  "text": "In drei Wellen landeten 39.620 Soldaten per Fallschirm. Ziel: Brücken von Eindhoven bis Arnhem erobern. Der Plan hieß Market für die Luft, Garden für den Boden. Das war das größte Luftlandeeinsatz bis dahin. Die Alliierten wollten in 48 Stunden 100 km vorrücken. Die Brücke fiel nicht, die Briten verloren 8.000 Mann. Eisenhower nannte den Einsatz zu 50 % erfolgreich. Montgomery dagegen sah fast vollen Erfolg – 90 %. Am Ende zog man sich zurück, die Brücke blieb deutsch. Und genau das war der Start des größten Luftlandeeinsatzes.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "LJ8840EAmvM",
+  "ig_link": null,
+  "run_id": "51755630854",
+  "dauer": 46.8,
+  "stats": {}
  }
 ]
