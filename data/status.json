@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-26T07:57:43.469140+01:00"
+  },
+  "2026-12-26 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51922085947",
+   "message_id": 1020,
+   "titel": "Der wahre Grund für seinen Tod",
+   "thema": "George Michael",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-26T09:39:30.007522+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID-2svfUEnl77o_MpP6rcCh_xIJLk9AAIQHwAC4dh4UUZSOE-bBG25PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
