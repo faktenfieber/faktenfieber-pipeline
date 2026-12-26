@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-26T17:57:03.302820+01:00"
+  },
+  "2026-12-27 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51994707158",
+   "message_id": 1026,
+   "titel": "Nazi baute Zeitmaschine für Hitler",
+   "thema": "Indiana Jones und das Rad des Schicksals",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-26T20:11:28.645763+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEAWswEWAqPEkJ46l-DszDwQLIy_M0AAL0JgAC4diAUaUqB1VP8_V8PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
