@@ -2912,11 +2912,8 @@
   "ig_link": null,
   "run_id": "45839743607",
   "dauer": 57.8,
-  "stats": {
-   "yt_aufrufe": 123,
-   "yt_likes": 1
-  },
-  "punkte": 7.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-26T17:41:00.126019+01:00"
  },
  {
@@ -5162,6 +5159,31 @@
   "ig_link": null,
   "run_id": "51922085947",
   "dauer": 54.5,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-26 18:00",
+  "gepostet": "2026-12-26T17:57:03.303971+01:00",
+  "titel": "Warum Sisi mit 44 starb",
+  "thema": "Elisabeth von Österreich",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 194,
+  "fan": null,
+  "frage": "Welches Detail von Sisis Leben fasziniert dich am meisten?",
+  "catch": 9,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 6.6,
+  "modus": "fakt",
+  "text": "Sie heiratete mit 16. Sie heiratete Franz Joseph, den Kaiser von Österreich. Geboren wurde sie am 24. Dezember 1837 in München. Ihre Familie war die bayerische Dynastie Wittelsbach. Als Kaiserin musste sie den strengen Hofalltag akzeptieren. Der Hof war voller Regeln und Etikette. Ihr Vater zeigte wenig Interesse an der Erziehung. Er verbrachte selten Zeit mit den Kindern. Sie war unruhig und liebte das Reiten, empfand den Hofalltag jedoch als erstickend. Sie schrieb Gedichte und zeichnete gern. 1867 half sie beim Aufbau des Doppelreichs. Damit stärkte sie die Bindung zu Ungarn. Doch der Tod ihres Sohnes Rudolf zerstörte sie. Rudolf starb 1889 bei Mayerling. Deshalb baute sie sich ein Schloss auf Korfu. Das Schloss hieß Achilleion. 1898 wurde sie in Genf erstochen. Deshalb ist ihr Schicksal so tragisch:",
+  "stunde": "18",
+  "ig": null,
+  "yt": "VQAwA_rlTwA",
+  "ig_link": null,
+  "run_id": "51940154358",
+  "dauer": 66.1,
   "stats": {}
  }
 ]
