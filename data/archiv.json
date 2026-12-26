@@ -2858,11 +2858,8 @@
   "ig_link": null,
   "run_id": "45755666414",
   "dauer": 57.8,
-  "stats": {
-   "yt_aufrufe": 8,
-   "yt_likes": 0
-  },
-  "punkte": 0.4,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-26T07:06:07.842911+01:00"
  },
  {
@@ -2893,7 +2890,7 @@
    "yt_likes": 21
   },
   "punkte": 93.0,
-  "stats_am": "2026-12-26T07:06:07.842936+01:00"
+  "stats_am": "2026-12-26T07:57:44.513254+01:00"
  },
  {
   "slot": "2026-11-26 18:00",
@@ -2923,7 +2920,7 @@
    "yt_likes": 1
   },
   "punkte": 7.2,
-  "stats_am": "2026-12-26T07:06:07.842941+01:00"
+  "stats_am": "2026-12-26T07:57:44.513275+01:00"
  },
  {
   "slot": "2026-11-27 08:00",
@@ -2953,7 +2950,7 @@
    "yt_likes": 3
   },
   "punkte": 35.2,
-  "stats_am": "2026-12-26T07:06:07.842945+01:00"
+  "stats_am": "2026-12-26T07:57:44.513284+01:00"
  },
  {
   "slot": "2026-11-27 12:00",
@@ -2983,7 +2980,7 @@
    "yt_likes": 2
   },
   "punkte": 19.3,
-  "stats_am": "2026-12-26T07:06:07.842948+01:00"
+  "stats_am": "2026-12-26T07:57:44.513291+01:00"
  },
  {
   "slot": "2026-11-27 18:00",
@@ -3013,7 +3010,7 @@
    "yt_likes": 1
   },
   "punkte": 47.3,
-  "stats_am": "2026-12-26T07:06:07.842952+01:00"
+  "stats_am": "2026-12-26T07:57:44.513298+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3043,7 +3040,7 @@
    "yt_likes": 10
   },
   "punkte": 57.4,
-  "stats_am": "2026-12-26T07:06:07.842955+01:00"
+  "stats_am": "2026-12-26T07:57:44.513304+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3073,7 +3070,7 @@
    "yt_likes": 6
   },
   "punkte": 37.1,
-  "stats_am": "2026-12-26T07:06:07.842960+01:00"
+  "stats_am": "2026-12-26T07:57:44.513313+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3103,7 +3100,7 @@
    "yt_likes": 16
   },
   "punkte": 66.0,
-  "stats_am": "2026-12-26T07:06:07.842964+01:00"
+  "stats_am": "2026-12-26T07:57:44.513319+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3133,7 +3130,7 @@
    "yt_likes": 8
   },
   "punkte": 40.4,
-  "stats_am": "2026-12-26T07:06:07.842967+01:00"
+  "stats_am": "2026-12-26T07:57:44.513325+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3163,7 +3160,7 @@
    "yt_likes": 56
   },
   "punkte": 138.9,
-  "stats_am": "2026-12-26T07:06:07.842970+01:00"
+  "stats_am": "2026-12-26T07:57:44.513331+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3193,7 +3190,7 @@
    "yt_likes": 3
   },
   "punkte": 20.3,
-  "stats_am": "2026-12-26T07:06:07.842973+01:00"
+  "stats_am": "2026-12-26T07:57:44.513338+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -5118,6 +5115,31 @@
   "ig_link": null,
   "run_id": "51800012321",
   "dauer": 50.8,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-26 08:00",
+  "gepostet": "2026-12-26T07:57:43.470481+01:00",
+  "titel": "480 Millionen Dollar – 20‑mal Budget",
+  "thema": "Kevin – Allein zu Haus",
+  "hook_stil": "Mythos-Check",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 192,
+  "fan": null,
+  "frage": "Welches Detail zu Kevin war dir noch nie bewusst?",
+  "catch": 9,
+  "faden": 6,
+  "serie": null,
+  "schwierigkeit": 6.2,
+  "modus": "fakt",
+  "text": "Der Film kassierte fast 480 Millionen $, über 20‑mal sein Budget! Er erzählt die Geschichte von Kevin, einem kleinen Jungen. 1990 kommt Kevin allein nach Hause, während seine Familie verreist. Zwei trottelige Einbrecher versuchen, sein Haus zu plündern. Kevin verteidigt das Haus mit selbstgebauten, verrückten Fallen. Der Film kostete 18 Millionen US‑Dollar. Trotzdem spielte er weltweit rund 476,7 Millionen ein. Das sind mehr als das 20‑fache des Budgets. Er wurde am 10. November 1990 in den USA vorgestellt. In Deutschland kam er am 14. Dezember in die Kinos. Die Szenen wurden in Winnetka und Chicago gedreht. Und das war erst der Anfang, weil",
+  "stunde": "08",
+  "ig": null,
+  "yt": "qC0BFS8CeAU",
+  "ig_link": null,
+  "run_id": "51842095398",
+  "dauer": 53.3,
   "stats": {}
  }
 ]
