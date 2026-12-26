@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-26T11:57:02.451644+01:00"
+  },
+  "2026-12-26 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "51940154358",
+   "message_id": 1023,
+   "titel": "Warum Sisi mit 44 starb",
+   "thema": "Elisabeth von Österreich",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-26T12:25:36.913871+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAID_msvpDAVkpsm0Yn5EGZhzRLUECjMAAJTHwAC4dh4UV5Iwp1ALI0BPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
