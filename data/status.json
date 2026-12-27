@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-27T17:57:19.400348+01:00"
+  },
+  "2026-12-28 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52157934974",
+   "message_id": 1044,
+   "titel": "Der Cowboy, der nie schoss",
+   "thema": "Clint Eastwood",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-27T20:18:25.604307+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEE2sxZIEy_1T5EoHclGnpUdQQz_CDAAJOJAACJU6IUUHjBia0AAFOdz0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-27T17:41:03.126359+01:00",
