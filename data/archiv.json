@@ -2993,11 +2993,8 @@
   "ig_link": null,
   "run_id": "46016581799",
   "dauer": 46.5,
-  "stats": {
-   "yt_aufrufe": 928,
-   "yt_likes": 1
-  },
-  "punkte": 47.4,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-27T17:41:02.326873+01:00"
  },
  {
@@ -5228,6 +5225,31 @@
   "ig_link": null,
   "run_id": "52081743653",
   "dauer": 57.3,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-27 18:00",
+  "gepostet": "2026-12-27T17:57:19.401200+01:00",
+  "titel": "Wie ein Musical 764 Mio. $ einbrachte",
+  "thema": "Wicked (Film)",
+  "hook_stil": "Frage",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 197,
+  "fan": null,
+  "frage": "Welcher Film-Flop sollte als nächstes dran sein?",
+  "catch": 9,
+  "faden": 3,
+  "serie": null,
+  "schwierigkeit": 6.2,
+  "modus": "fakt",
+  "text": "Wird ein Musical 764 Mio. $ einbringen? Wicked ist die Verfilmung des berühmten Musicals aus dem Jahr 2003. Der Film erscheint 2024 und basiert auf dem Roman von 1995. Regisseur Jon M. Chu hat die lange Produktion geleitet. Dreharbeiten starteten 2022 in England und wurden unterbrochen. Der Grund war der große Streik der Schauspieler im Jahr 2023. Die Fortsetzung kam erst im November 2025 in die Kinos. Der Film hat weltweit 764 Millionen Dollar eingenommen. Das Budget lag bei nur 150 Millionen Dollar. Das ist mehr als das Vierfache der Produktionskosten. Er ist der erfolgreichste Film aus der Oz-Welt aller Zeiten. Das Musical wurde speziell in zwei Teile gespalten. So konnten die Charaktere endlich richtig entwickelt werden. Und das war der Grund, warum 764 Mio. $ einbrachte.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "iTL7KQ6sEog",
+  "ig_link": null,
+  "run_id": "52101688503",
+  "dauer": 63.3,
   "stats": {}
  }
 ]
