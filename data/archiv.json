@@ -2966,11 +2966,8 @@
   "ig_link": null,
   "run_id": "45966234841",
   "dauer": 60.9,
-  "stats": {
-   "yt_aufrufe": 346,
-   "yt_likes": 2
-  },
-  "punkte": 19.3,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-27T11:06:04.067818+01:00"
  },
  {
@@ -3001,7 +2998,7 @@
    "yt_likes": 1
   },
   "punkte": 47.4,
-  "stats_am": "2026-12-27T11:06:04.067837+01:00"
+  "stats_am": "2026-12-27T11:57:21.621013+01:00"
  },
  {
   "slot": "2026-11-28 08:00",
@@ -3031,7 +3028,7 @@
    "yt_likes": 10
   },
   "punkte": 57.4,
-  "stats_am": "2026-12-27T11:06:04.067841+01:00"
+  "stats_am": "2026-12-27T11:57:21.621030+01:00"
  },
  {
   "slot": "2026-11-28 12:00",
@@ -3061,7 +3058,7 @@
    "yt_likes": 6
   },
   "punkte": 37.2,
-  "stats_am": "2026-12-27T11:06:04.067846+01:00"
+  "stats_am": "2026-12-27T11:57:21.621035+01:00"
  },
  {
   "slot": "2026-11-28 18:00",
@@ -3091,7 +3088,7 @@
    "yt_likes": 16
   },
   "punkte": 66.2,
-  "stats_am": "2026-12-27T11:06:04.067850+01:00"
+  "stats_am": "2026-12-27T11:57:21.621038+01:00"
  },
  {
   "slot": "2026-11-29 08:00",
@@ -3121,7 +3118,7 @@
    "yt_likes": 8
   },
   "punkte": 40.4,
-  "stats_am": "2026-12-27T11:06:04.067853+01:00"
+  "stats_am": "2026-12-27T11:57:21.621040+01:00"
  },
  {
   "slot": "2026-11-29 12:00",
@@ -3151,7 +3148,7 @@
    "yt_likes": 56
   },
   "punkte": 139.0,
-  "stats_am": "2026-12-27T11:06:04.067856+01:00"
+  "stats_am": "2026-12-27T11:57:21.621043+01:00"
  },
  {
   "slot": "2026-11-29 18:00",
@@ -3181,7 +3178,7 @@
    "yt_likes": 3
   },
   "punkte": 20.4,
-  "stats_am": "2026-12-27T11:06:04.067861+01:00"
+  "stats_am": "2026-12-27T11:57:21.621047+01:00"
  },
  {
   "slot": "2026-11-30 08:00",
@@ -5206,6 +5203,31 @@
   "ig_link": null,
   "run_id": "51994707158",
   "dauer": 33.0,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-27 12:00",
+  "gepostet": "2026-12-27T11:57:20.183261+01:00",
+  "titel": "Harry Potter neu auf HBO – alles zum Start",
+  "thema": "Harry Potter (Fernsehserie)",
+  "hook_stil": "Zeitsprung",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 196,
+  "fan": null,
+  "frage": "Welcher Casting‑Moment überrascht dich am meisten?",
+  "catch": 9,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 6.9,
+  "modus": "fakt",
+  "text": "John Lithgow ist der erste US‑Dumbledore – 32 000 Kids bewarben sich. Die Serie startet auf HBO Max und ist die zweite Adaption. Dominic McLaughlin, Arabella Stanton und Alastair Stout spielen die drei Freunde. John Lithgow übernimmt Dumbledore – erstmals ein US‑Schauspieler als Schulleiter. Jede Staffel adaptiert ein Buch; die ersten acht Episoden decken den ersten Roman ab. Die Dreharbeiten begannen im Juli im Leavesden Studio, wo die Filme entstanden sind. Die Produktion soll insgesamt zehn Jahre dauern, mit neuen Staffeln höchstens alle zwei Jahre. Über 32 000 Kinder haben für die drei Hauptrollen vorgesprochen. Die Serie bleibt eng an den Büchern: Harry lebt bei den Dursleys, entdeckt Hogwarts und kämpft um den Stein der Weisen. Und das erklärt, warum 32 000 Kids um die Hauptrollen kämpfen.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "edaxPmjzbq4",
+  "ig_link": null,
+  "run_id": "52081743653",
+  "dauer": 57.3,
   "stats": {}
  }
 ]
