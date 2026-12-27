@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-27T11:57:20.182236+01:00"
+  },
+  "2026-12-27 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52101688503",
+   "message_id": 1035,
+   "titel": "Wie ein Musical 764 Mio. $ einbrachte",
+   "thema": "Wicked (Film)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-27T12:32:07.794368+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIECmsw9zfJL_P-hXlujZrPzEPnJjXSAAJ0IwACJU6IUZt9fIDtkAipPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
