@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-27T07:57:20.694757+01:00"
+  },
+  "2026-12-27 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52081743653",
+   "message_id": 1031,
+   "titel": "Harry Potter neu auf HBO – alles zum Start",
+   "thema": "Harry Potter (Fernsehserie)",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-27T09:35:28.064647+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEBmswzc_n94Hq7IOVrJVLyLailh2eAAJyJwAC4diAUezUhWTicbztPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-07T17:27:09.516599+01:00",
