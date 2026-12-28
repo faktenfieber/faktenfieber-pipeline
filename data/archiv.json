@@ -3047,11 +3047,8 @@
   "ig_link": null,
   "run_id": "46126153749",
   "dauer": 49.8,
-  "stats": {
-   "yt_aufrufe": 625,
-   "yt_likes": 6
-  },
-  "punkte": 37.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-28T11:41:07.563207+01:00"
  },
  {
@@ -5272,6 +5269,31 @@
   "ig_link": null,
   "run_id": "52157934974",
   "dauer": 72.2,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-28 12:00",
+  "gepostet": "2026-12-28T11:57:13.636529+01:00",
+  "titel": "Macht, Mord und ein Mammut-Set im alten Rom",
+  "thema": "Der Untergang des Römischen Reiches",
+  "hook_stil": "Zeitsprung",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 199,
+  "fan": null,
+  "frage": "Welches historische Film-Detail würdest du gern genauer kennen?",
+  "catch": 8,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 6.0,
+  "modus": "fakt",
+  "text": "Der Film baute das größte Freiluft-Set aller Zeiten – 92.000 m². Wir springen ins Jahr 180 n. Chr., als Kaiser Marcus Aurelius an der Donau kämpft. Sein Sohn Commodus will die Macht. Aurelius plant den ehrlichen General Livius als Nachfolger. Commodus' Vertrauter Cleander vergiftet Aurelius, um den Thron für Commodus zu sichern. Livius übernimmt das Kommando und führt die Armee gegen die Germanen an der Donau. Er besiegt die Germanen. Im Osten steigt die Steuerlast und das Volk rebelliert. Trotz des Aufwands kostete die Produktion 16 Millionen Dollar. Sie brachte nur 4,75 Millionen ein. Der Film dauert fast drei Stunden – 173 Minuten. Am Ende bleibt die Botschaft: Macht ohne Moral führt zum Untergang. Das gilt heute noch.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "SUlyKNrtBmk",
+  "ig_link": null,
+  "run_id": "52268333111",
+  "dauer": 59.5,
   "stats": {}
  }
 ]
