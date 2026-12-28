@@ -3074,11 +3074,8 @@
   "ig_link": null,
   "run_id": "46150926905",
   "dauer": 61.8,
-  "stats": {
-   "yt_aufrufe": 1004,
-   "yt_likes": 16
-  },
-  "punkte": 66.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-28T17:41:04.963410+01:00"
  },
  {
@@ -5294,6 +5291,31 @@
   "ig_link": null,
   "run_id": "52268333111",
   "dauer": 59.5,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-28 18:00",
+  "gepostet": "2026-12-28T17:57:13.413401+01:00",
+  "titel": "Stimme steigt nach OP – das wahre Drama",
+  "thema": "Adele Neuhauser",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "trend",
+  "folge": 200,
+  "fan": null,
+  "frage": "Welches Detail über ihre Stimme hat dich am meisten überrascht?",
+  "catch": 8,
+  "faden": 5,
+  "serie": null,
+  "schwierigkeit": 4.3,
+  "modus": "fakt",
+  "text": "Nach der OP war ihre Stimme etwas höher. Das ist nicht das Seltsamste. Seit 2010 spielt sie Bibi Fellner im Tatort Wien. Die Figur ist eine trinkende Ermittlerin mit Burn‑out. Adele wurde 1959 in Athen geboren. Sie zog mit vier nach Wien. Ihr Vater war ein griechisch‑österreichischer Architekt. Die Mutter war Österreicherin. Mit sechs wollte sie Schauspielerin werden. 2008 ließ sie wegen Reinke‑Ödems die Stimmbänder operieren. Seitdem nennt man sie am Telefon nie mehr Herr Neuhauser. Erzähl deinem Freund die schräge Karriere in zwei Sätzen.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "9AzxEvq51kM",
+  "ig_link": null,
+  "run_id": "52307543252",
+  "dauer": 42.9,
   "stats": {}
  }
 ]
