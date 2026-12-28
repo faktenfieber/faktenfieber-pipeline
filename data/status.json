@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-28T07:57:04.285382+01:00"
+  },
+  "2026-12-28 12:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52268333111",
+   "message_id": 1051,
+   "titel": "Macht, Mord und ein Mammut-Set im alten Rom",
+   "thema": "Der Untergang des Römischen Reiches",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-28T10:47:01.851281+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEGmsyMBXuBX8AAbn8iKsvOFCB4J9a6QACRyAAAiVOkFEyQNbC3sh8Tz0E",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-27T17:41:03.126359+01:00",
