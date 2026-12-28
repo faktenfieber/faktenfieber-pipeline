@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-28T11:57:13.635505+01:00"
+  },
+  "2026-12-28 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52307543252",
+   "message_id": 1054,
+   "titel": "Stimme steigt nach OP – das wahre Drama",
+   "thema": "Adele Neuhauser",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-28T14:49:13.177467+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEHWsyaNjDUQkj5W2BgqmCcQw4_WqoAAKQIAACJU6QUYx1CSncmUrlPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-27T17:41:03.126359+01:00",
