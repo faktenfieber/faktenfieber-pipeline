@@ -3128,11 +3128,8 @@
   "ig_link": null,
   "run_id": "46242949512",
   "dauer": 62.1,
-  "stats": {
-   "yt_aufrufe": 1664,
-   "yt_likes": 56
-  },
-  "punkte": 139.2,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-29T11:41:00.599573+01:00"
  },
  {
@@ -5338,6 +5335,31 @@
   "ig_link": null,
   "run_id": "52412837866",
   "dauer": 69.3,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-29 12:00",
+  "gepostet": "2026-12-29T11:57:00.850010+01:00",
+  "titel": "Ein Ton, lauter als jeder Wal",
+  "thema": "Bloop",
+  "hook_stil": "Widerspruch",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 202,
+  "fan": null,
+  "frage": "Welches unerklärte Geräusch fasziniert dich am meisten?",
+  "catch": 9,
+  "faden": 7,
+  "serie": null,
+  "schwierigkeit": 3.2,
+  "modus": "fakt",
+  "text": "Ein seltsamer Ton kam aus dem tiefen Ozean. Im Südpazifik hörte man ihn 1997. Ein Sondermikrofon der US-Marine fing ihn auf. Er war über 5.000 Kilometer weit zu hören. Viele dachten zuerst an ein riesiges Tier. Doch kein Tier kann so laut sein. Experten sagen heute: Es war ein Eisbruch. 2008 hörte man ähnliches bei einem Eisberg. Der Ton wurde eine Minute lang lauter. Das passt genau zu brechendem Eis. Eisgeräusche reisen also sehr weit im Wasser.",
+  "stunde": "12",
+  "ig": null,
+  "yt": "re3Qn8cKSaQ",
+  "ig_link": null,
+  "run_id": "52482178052",
+  "dauer": 38.0,
   "stats": {}
  }
 ]
