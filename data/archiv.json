@@ -3155,11 +3155,8 @@
   "ig_link": null,
   "run_id": "46273218313",
   "dauer": 65.7,
-  "stats": {
-   "yt_aufrufe": 351,
-   "yt_likes": 3
-  },
-  "punkte": 20.6,
+  "stats": {},
+  "punkte": 0.0,
   "stats_am": "2026-12-29T17:41:21.066987+01:00"
  },
  {
@@ -5360,6 +5357,31 @@
   "ig_link": null,
   "run_id": "52482178052",
   "dauer": 38.0,
+  "stats": {}
+ },
+ {
+  "slot": "2026-12-29 18:00",
+  "gepostet": "2026-12-29T17:57:05.142108+01:00",
+  "titel": "Das rätselhafte Sonnenphänomen von 1917",
+  "thema": "Sonnenwunder",
+  "hook_stil": "Frage",
+  "stimme": "Charon",
+  "quelle": "ideen",
+  "folge": 203,
+  "fan": null,
+  "frage": "Welches Naturphänomen würdest du gern live erleben?",
+  "catch": 9,
+  "faden": 4,
+  "serie": null,
+  "schwierigkeit": 6.4,
+  "modus": "fakt",
+  "text": "Warum verwandelte sich die Sonne 1917 in eine bunte, drehende Scheibe? An diesem Tag versammelten sich Zehntausende in der Cova da Iria bei Fátima. Nach einem Regenguss brachen die Wolken auf. Die Sonne zeigte sich als bunte, drehende Scheibe. Sie strahlte weniger hell. Sie warf bunte Schatten. Dann neigte sie sich zur Seite. Sie zog in einem Zick‑Zack‑Kurs auf die Erde zu. Das Ganze dauerte etwa zehn Minuten, berichten Zeitzeugen. Einige sagten, ihr nasser Boden und Kleidung trockneten in dieser kurzen Zeit. Forscher wie Stewart Campbell vermuten ein Staub‑Wolken‑Phänomen als Ursache. Andere erklären das Phänomen als optische Täuschung durch langes Starren. Die katholische Kirche erklärte das Ereignis 1930 für glaubwürdig. Und genau das Wunder lässt uns bis heute staunen.",
+  "stunde": "18",
+  "ig": null,
+  "yt": "uYIrLaQmaSY",
+  "ig_link": null,
+  "run_id": "52527451038",
+  "dauer": 53.9,
   "stats": {}
  }
 ]
