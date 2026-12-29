@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-28T17:57:13.411897+01:00"
+  },
+  "2026-12-29 08:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52412837866",
+   "message_id": 1057,
+   "titel": "Ina Müller war pharmazeutisch‑technische Assistentin",
+   "thema": "Ina Müller",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-29T01:09:36.601966+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEIGsy-kDD7X57H_AohuX18if52EB2AAJCIwAC3wyYUcb7LFe7PphdPQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-27T17:41:03.126359+01:00",
