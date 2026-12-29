@@ -441,6 +441,21 @@
    },
    "ig_media_id": null,
    "gepostet_um": "2026-12-29T11:57:00.848558+01:00"
+  },
+  "2026-12-29 18:00": {
+   "status": "freigegeben",
+   "auto": true,
+   "run_id": "52527451038",
+   "message_id": 1065,
+   "titel": "Das rätselhafte Sonnenphänomen von 1917",
+   "thema": "Sonnenwunder",
+   "extra": false,
+   "neu_gemacht": 0,
+   "erstellt": "2026-12-29T14:14:13.018318+01:00",
+   "wunsch": "",
+   "verworfen": [],
+   "tg_file": "BAACAgQAAxkDAAIEKGszsiSlmS4Nt4JNRqitTQXnxSbAAALEIQAC3wygUXZ-2PGhJKE7PQQ",
+   "modus": "fakt"
   }
  },
  "ig_token_erneuert": "2026-12-27T17:41:03.126359+01:00",
