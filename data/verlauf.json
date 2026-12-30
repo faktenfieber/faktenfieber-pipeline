@@ -190,12 +190,8 @@
  },
  {
   "tag": "2026-11-30",
-  "yt_abos": 65,
-  "yt_aufrufe_gesamt": 73236,
-  "yt_shorts_90": 76954,
   "ig_follower": null,
   "ig_beitraege": null,
-  "yt_videos_summe": null,
   "basis_zeit": "00:06"
  },
  {
@@ -493,6 +489,16 @@
   "yt_abos": 73,
   "yt_aufrufe_gesamt": 82826,
   "yt_shorts_90": 82844,
+  "ig_follower": null,
+  "ig_beitraege": null,
+  "yt_videos_summe": null,
+  "basis_zeit": "00:06"
+ },
+ {
+  "tag": "2026-12-31",
+  "yt_abos": 73,
+  "yt_aufrufe_gesamt": 82860,
+  "yt_shorts_90": 82871,
   "ig_follower": null,
   "ig_beitraege": null,
   "yt_videos_summe": null,
